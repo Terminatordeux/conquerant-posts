@@ -32,7 +32,9 @@ jobs:
           POST_NUM: ${{ inputs.post_num }}
           DRY_RUN: ${{ inputs.dry_run }}
           BRANCHE: ${{ github.ref_name }}
-        run: python scripts/publier.py
+        run: |
+          if [ "$DRY_RUN" = "1" ]; then python scripts/diag.py; fi
+          python scripts/publier.py
       - name: Marquer comme publié
         if: success()
         run: |
