@@ -1,0 +1,48 @@
+{
+ "date": "dimanche 20 décembre 2026",
+ "format": "Histoire",
+ "angle": "Procrastination",
+ "mot_cle": "GO",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "IL ATTENDAIT LE <span class=a>BON MOMENT.</span>",
+   "photo": "horloge/4"
+  },
+  {
+   "type": "recit",
+   "html": "À 25 ans, il voulait écrire un livre.<br>« Quand j'aurai plus de temps. »",
+   "photo": "fenetre-lumiere/4"
+  },
+  {
+   "type": "recit",
+   "html": "À 30 ans : « Quand le travail sera plus calme. »<br>À 35 ans : « Quand les enfants seront plus grands. »",
+   "photo": "bougie/5"
+  },
+  {
+   "type": "recit",
+   "html": "À 40 ans, il réalise :<br><span class=a>le bon moment n'est jamais venu.</span>",
+   "photo": "ecriture-main/3"
+  },
+  {
+   "type": "recit",
+   "html": "Il commence le soir même.<br>Une page par jour. Pas plus.",
+   "photo": "carnet-cafe/1"
+  },
+  {
+   "type": "recit",
+   "html": "Un an plus tard, il tient <span class=a>365 pages</span> entre ses mains.",
+   "photo": "livres-pile/1"
+  },
+  {
+   "type": "resume",
+   "html": "LE BON MOMENT, C'EST CELUI OÙ <span class=a>TU COMMENCES.</span>",
+   "photo": "lever-soleil/3"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Le bon moment n'est jamais venu. Alors il l'a créé.\n\nOn attend toujours d'avoir plus de temps, plus d'argent, plus de calme. En réalité, on ne commence jamais prêt. On commence, puis on devient prêt.\n\nQu'est-ce que tu attends de faire « au bon moment » ? 👇\n\nÉcris GO si tu commences aujourd'hui.\n\n📌 Enregistre ce post.\n📤 Envoie-le à quelqu'un qui attend le bon moment.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#procrastination #ecrire #motivation #passeralaction #reves"
+}

@@ -1,0 +1,52 @@
+{
+ "date": "mardi 15 décembre 2026",
+ "format": "Liste",
+ "angle": "Procrastination",
+ "mot_cle": "GO",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 PIÈGES QUI TUENT TA <span class=a>PRODUCTIVITÉ</span> LE MATIN",
+   "photo": "horloge/2"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Le téléphone au réveil",
+   "texte": "Tu commences ta journée<br>avec les priorités des autres."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Les mails en premier",
+   "texte": "Tu réponds au lieu d'avancer."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Pas de priorité claire",
+   "texte": "Sans objectif du jour,<br>tout semble urgent."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Les petites tâches d'abord",
+   "texte": "Tu te sens occupé.<br>Le gros dossier attend toujours."
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Le snooze",
+   "texte": "Tu commences la journée<br>en repoussant. Déjà."
+  },
+  {
+   "type": "resume",
+   "html": "GAGNE TA MATINÉE. <span class=a>TU GAGNES TA JOURNÉE.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Ta journée se joue souvent dans la première heure.\n\nCes 5 pièges ont l'air anodins. Ils te volent pourtant ton meilleur moment : celui où ton énergie et ta concentration sont au maximum.\n\nLequel des 5 est ton piège préféré ? 👇\n\nÉcris GO si tu commences aujourd'hui.\n\n📌 Enregistre ce post.\n📤 Envoie-le à quelqu'un qui commence la journée sur son téléphone.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#productivite #routinematinale #procrastination #habitudes #organisation"
+}

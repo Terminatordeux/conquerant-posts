@@ -1,0 +1,64 @@
+{
+ "date": "vendredi 18 décembre 2026",
+ "format": "Liste",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "7 USAGES DE L'<span class=a>IA</span> QUE PERSONNE NE T'A MONTRÉS",
+   "photo": "ecran-code/2"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Préparer une conversation difficile",
+   "texte": "Elle joue l'autre personne.<br>Tu t'entraînes."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Comprendre un contrat",
+   "texte": "Elle t'explique les clauses<br>en mots simples."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Négocier",
+   "texte": "Elle t'aide à préparer tes arguments<br>avant un rendez-vous."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Cuisiner avec ton frigo",
+   "texte": "Liste ce qu'il te reste.<br>Elle propose des recettes."
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Apprendre une langue",
+   "texte": "Discute avec elle en anglais<br>et demande-lui de te corriger."
+  },
+  {
+   "type": "point",
+   "n": "06",
+   "titre": "Préparer un voyage",
+   "texte": "Budget, itinéraire, valise :<br>tout en un seul échange."
+  },
+  {
+   "type": "point",
+   "n": "07",
+   "titre": "Faire le point",
+   "texte": "Raconte ta semaine.<br>Elle t'aide à prendre du recul."
+  },
+  {
+   "type": "resume",
+   "html": "L'IA N'EST PAS QU'UN OUTIL DE TRAVAIL. C'EST UN <span class=a>COPILOTE.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "L'IA, ce n'est pas que pour écrire des mails.\n\nVoici 7 usages du quotidien que peu de gens connaissent. Teste-en un ce week-end avec Claude ou l'IA de ton choix.\n\nLequel tu vas tester en premier ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post pour le tester ce week-end.\n📤 Envoie-le à quelqu'un qui n'utilise l'IA que pour le travail.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#intelligenceartificielle #astuces #ia #claudeai #productivite"
+}

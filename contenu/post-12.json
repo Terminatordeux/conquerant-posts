@@ -1,0 +1,48 @@
+{
+ "date": "mardi 8 décembre 2026",
+ "format": "Histoire",
+ "angle": "Se relever",
+ "mot_cle": "DÉCLIC",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "LICENCIÉ À <span class=a>45 ANS.</span>",
+   "photo": "rue-pluie/2"
+  },
+  {
+   "type": "recit",
+   "html": "20 ans dans la même entreprise.<br>Un lundi matin, un rendez-vous de 10 minutes.<br>Fini.",
+   "photo": "pont-brouillard/4"
+  },
+  {
+   "type": "recit",
+   "html": "Les premières semaines, il ne sort presque plus.<br>Il se sent <span class=a>trop vieux pour recommencer.</span>",
+   "photo": "bougie/2"
+  },
+  {
+   "type": "recit",
+   "html": "Puis il fait la liste de ce qu'il sait faire.<br>Elle est plus longue qu'il ne le pensait.",
+   "photo": "ecriture-main/3"
+  },
+  {
+   "type": "recit",
+   "html": "Il se forme le soir, propose ses services,<br>essuie des refus, recommence.",
+   "photo": "pont-brouillard/2"
+  },
+  {
+   "type": "recit",
+   "html": "Deux ans plus tard, il dirige sa propre entreprise.<br><span class=a>Il n'a jamais été aussi libre.</span>",
+   "photo": "ville-aube/1"
+  },
+  {
+   "type": "resume",
+   "html": "CE N'EST PAS LA FIN. C'EST UN <span class=a>NOUVEAU DÉPART.</span>",
+   "photo": "sommet-nuages/4"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Licencié à 45 ans. Libre à 47.\n\nUn coup dur peut ressembler à une fin. Avec le recul, c'est souvent le début d'autre chose.\n\nQuel coup dur a fini par t'ouvrir une porte ? 👇\n\nÉcris DÉCLIC si tu en avais besoin aujourd'hui.\n\n📌 Enregistre ce post pour les périodes de doute.\n📤 Envoie-le à quelqu'un qui doit tout recommencer.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#reconversion #resilience #entrepreneuriat #motivation #nouveaudepart"
+}

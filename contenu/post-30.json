@@ -1,0 +1,43 @@
+{
+ "date": "samedi 26 décembre 2026",
+ "format": "Histoire",
+ "angle": "Se relever",
+ "mot_cle": "DÉCLIC",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "IL A FINI L'ANNÉE <span class=a>AU PLUS BAS.</span>",
+   "photo": "rue-pluie/5"
+  },
+  {
+   "type": "recit",
+   "html": "Un projet raté, une séparation, des dettes.<br>Le 31 décembre, il ne voulait même pas sortir.",
+   "photo": "feu-artifice/3"
+  },
+  {
+   "type": "recit",
+   "html": "Le 1er janvier, il ne prend pas de grandes résolutions.<br>Il note <span class=a>une seule chose</span> à faire chaque jour.",
+   "photo": "fenetre-lumiere/3"
+  },
+  {
+   "type": "recit",
+   "html": "Ranger son appartement.<br>Appeler un ami.<br>Marcher 20 minutes.",
+   "photo": "chemin-foret/4"
+  },
+  {
+   "type": "recit",
+   "html": "Des petites victoires, jour après jour.<br>Elles finissent par devenir <span class=a>une nouvelle vie.</span>",
+   "photo": "plage-aube/1"
+  },
+  {
+   "type": "resume",
+   "html": "TU N'AS PAS BESOIN D'UN GRAND PLAN. JUSTE D'<span class=a>UN PAS PAR JOUR.</span>",
+   "photo": "lever-soleil/1"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Il a fini l'année au plus bas. Voici ce qu'il a changé.\n\nPas de grandes résolutions. Une seule petite action par jour. Parce que quand tout va mal, un pas suffit pour repartir.\n\nQuelle est ta seule chose à faire demain ? 👇\n\nÉcris DÉCLIC si tu en avais besoin aujourd'hui.\n\n📌 Enregistre ce post pour le 1er janvier.\n📤 Envoie-le à quelqu'un qui finit l'année difficilement.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#nouveaudepart #resilience #nouvelan #motivation #mindset"
+}

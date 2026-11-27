@@ -18,4 +18,4 @@ Quel refus t'a rendu plus fort ? Raconte en commentaire 👇
 
 .
 .
-#resilience #motivation #mindset #serelever #confianceensoi #developpementpersonnel #perseverance #nejamaisabandonner #reussite #discipline #mentalité #motivationfrancaise #ambition #inspiration #force
+#harrypotter #jkrowling #resilience #motivation #nejamaisabandonner

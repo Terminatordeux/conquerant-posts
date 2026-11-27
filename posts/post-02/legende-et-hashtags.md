@@ -18,4 +18,4 @@ Tu utilises déjà une IA au quotidien ? Dis-moi pour quoi en commentaire 👇
 
 .
 .
-#intelligenceartificielle #ia #claude #productivite #motivation #mindset #organisation #gagnerdutemps #entrepreneur #outilsia #developpementpersonnel #ambition #reussite #discipline #motivationfrancaise
+#intelligenceartificielle #ia #motivation #productivite #mindset

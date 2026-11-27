@@ -1,0 +1,48 @@
+{
+ "date": "lundi 14 décembre 2026",
+ "format": "Histoire",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "6 MOIS DE <span class=a>CANDIDATURES</span> SANS RÉPONSE.",
+   "photo": "ecran-code/1"
+  },
+  {
+   "type": "recit",
+   "html": "Il envoyait son CV partout.<br>Silence. Ou un mail automatique de refus.",
+   "photo": "clavier/2"
+  },
+  {
+   "type": "recit",
+   "html": "Un soir, il colle son CV dans une IA et demande :<br><span class=a>« Sois franc. Qu'est-ce qui ne va pas ? »</span>",
+   "photo": "ecran-code/3"
+  },
+  {
+   "type": "recit",
+   "html": "La réponse pique : trop long, trop vague,<br>aucun résultat chiffré.",
+   "photo": "carnet-cafe/2"
+  },
+  {
+   "type": "recit",
+   "html": "Il réécrit tout, adapte chaque candidature à l'offre,<br>prépare ses entretiens avec des questions d'entraînement.",
+   "photo": "ecriture-main/2"
+  },
+  {
+   "type": "recit",
+   "html": "Deux semaines plus tard, <span class=a>il signe.</span>",
+   "photo": "lever-soleil/2"
+  },
+  {
+   "type": "resume",
+   "html": "DEMANDE UN AVIS FRANC. PUIS <span class=a>CORRIGE.</span>",
+   "photo": "neige-sommet/6"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "6 mois sans réponse. 2 semaines pour signer.\n\nIl n'a pas changé de métier. Il a juste demandé un avis franc sur son CV, et il l'a écouté.\n\nTu as déjà demandé à une IA de critiquer ton travail ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post pour ta prochaine candidature.\n📤 Envoie-le à quelqu'un qui cherche un emploi.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#recherchedemploi #cv #intelligenceartificielle #emploi #motivation"
+}

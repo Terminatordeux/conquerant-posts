@@ -1,0 +1,43 @@
+{
+ "date": "samedi 5 décembre 2026",
+ "format": "Histoire",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "ELLE N'AVAIT <span class=a>JAMAIS LE TEMPS.</span>",
+   "photo": "fenetre-lumiere/5"
+  },
+  {
+   "type": "recit",
+   "html": "Salariée à plein temps, elle voulait lancer son activité de couture.<br>Mais le soir, elle était épuisée.",
+   "photo": "carnet-cafe/6"
+  },
+  {
+   "type": "recit",
+   "html": "Un jour, elle note tout ce qui lui prend du temps.<br>Mails, devis, publications, factures.",
+   "photo": "ecriture-main/2"
+  },
+  {
+   "type": "recit",
+   "html": "Elle confie une partie de ces tâches à une IA :<br>brouillons de mails, modèles de devis,<br>idées de posts.",
+   "photo": "ecran-code/3"
+  },
+  {
+   "type": "recit",
+   "html": "Résultat : <span class=a>près de 10 heures</span> gagnées chaque semaine.<br>Des heures rendues à la couture.",
+   "photo": "fenetre-lumiere/4"
+  },
+  {
+   "type": "resume",
+   "html": "L'IA NE CRÉE PAS À TA PLACE. ELLE TE <span class=a>LIBÈRE POUR CRÉER.</span>",
+   "photo": "plage-aube/1"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Elle n'avait jamais le temps. Jusqu'à ce qu'elle délègue à une IA.\n\nLe temps perdu n'est pas toujours dans les grandes tâches. Il se cache dans les petites : mails, devis, relances. C'est là que l'IA aide le plus.\n\nQuelle tâche tu aimerais ne plus jamais faire toi-même ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post.\n📤 Envoie-le à quelqu'un qui lance son projet à côté de son travail.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#intelligenceartificielle #entrepreneuriat #gagnerdutemps #productivite #couture"
+}

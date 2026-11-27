@@ -1,0 +1,52 @@
+{
+ "date": "lundi 21 décembre 2026",
+ "format": "Liste",
+ "angle": "Se relever",
+ "mot_cle": "DÉCLIC",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 RAISONS D'ÊTRE <span class=a>FIER DE TOI</span> CETTE ANNÉE",
+   "photo": "neige-sommet/5"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Tu es encore là",
+   "texte": "Malgré les jours difficiles.<br>Ce n'est pas rien."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Tu as appris",
+   "texte": "Chaque erreur t'a appris<br>quelque chose sur toi."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Tu as essayé",
+   "texte": "Même ce qui n'a pas marché<br>demandait du courage."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Tu as grandi",
+   "texte": "Tu ne réagis plus comme il y a un an.<br>Regarde le chemin."
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Tu veux encore avancer",
+   "texte": "Sinon, tu ne serais pas là<br>à lire ce post."
+  },
+  {
+   "type": "resume",
+   "html": "SOIS FIER DU CHEMIN, <span class=a>PAS SEULEMENT DE L'ARRIVÉE.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Même si cette année a été dure, tu as des raisons d'être fier.\n\nOn regarde souvent ce qu'on n'a pas réussi. Prends 2 minutes pour regarder ce que tu as traversé, appris et construit.\n\nDe quoi es-tu fier cette année ? Même une petite chose. 👇\n\nÉcris DÉCLIC si tu en avais besoin aujourd'hui.\n\n📌 Enregistre ce post pour le relire le 31 décembre.\n📤 Envoie-le à quelqu'un qui oublie de voir ses progrès.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#bilan2026 #fierdemoi #motivation #developpementpersonnel #confianceensoi"
+}

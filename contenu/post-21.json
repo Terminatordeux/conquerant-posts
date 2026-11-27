@@ -1,0 +1,43 @@
+{
+ "date": "jeudi 17 décembre 2026",
+ "format": "Histoire",
+ "angle": "Se relever",
+ "mot_cle": "DÉCLIC",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "PAS ASSEZ BON POUR L'<span class=a>ÉQUIPE.</span>",
+   "photo": "panier-basket/6"
+  },
+  {
+   "type": "recit",
+   "html": "Lycée de Wilmington, Caroline du Nord.<br>Un adolescent de 15 ans cherche son nom sur la liste de l'équipe première.",
+   "photo": "panier-basket/1"
+  },
+  {
+   "type": "recit",
+   "html": "Son nom n'y est pas.<br>Il joue dans <span class=a>l'équipe réserve.</span>",
+   "photo": "panier-basket/2"
+  },
+  {
+   "type": "recit",
+   "html": "Au lieu d'abandonner, il s'entraîne encore plus.<br>L'année suivante, il intègre l'équipe première.",
+   "photo": "salle-sport/2"
+  },
+  {
+   "type": "recit",
+   "html": "Son nom : <span class=a>Michael Jordan.</span><br>Six titres NBA avec les Chicago Bulls.",
+   "photo": "panier-basket/4"
+  },
+  {
+   "type": "resume",
+   "html": "UNE PORTE FERMÉE N'EST PAS <span class=a>LA FIN DU CHEMIN.</span>",
+   "photo": "neige-sommet/1"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "À 15 ans, il n'a pas été retenu dans l'équipe première de son lycée.\n\nMichael Jordan a commencé dans l'équipe réserve. Il a transformé cette déception en carburant, et a fini avec six titres NBA.\n\nQuelle déception t'a donné envie de te dépasser ? 👇\n\nÉcris DÉCLIC si tu en avais besoin aujourd'hui.\n\n📌 Enregistre ce post pour ton prochain « non ».\n📤 Envoie-le à quelqu'un qu'on n'a pas choisi.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#michaeljordan #basketball #resilience #motivation #nba"
+}

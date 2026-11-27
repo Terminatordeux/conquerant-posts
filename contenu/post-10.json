@@ -1,0 +1,47 @@
+{
+ "date": "dimanche 6 décembre 2026",
+ "format": "Liste",
+ "angle": "Procrastination",
+ "mot_cle": "GO",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "LA RÈGLE DES <span class=a>2 MINUTES</span> EN 4 ÉTAPES",
+   "photo": "bougie/6"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Choisis une seule tâche",
+   "texte": "Pas ta liste entière.<br>Une seule chose."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Si ça prend moins de 2 minutes",
+   "texte": "Fais-la tout de suite.<br>Pas plus tard. Maintenant."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Sinon, commence 2 minutes",
+   "texte": "Ouvre le fichier, écris une ligne,<br>enfile tes baskets."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Autorise-toi à t'arrêter",
+   "texte": "Tu continueras souvent.<br>Le plus dur, c'est de commencer."
+  },
+  {
+   "type": "resume",
+   "html": "COMMENCER EST <span class=a>90 %</span> DU TRAVAIL.",
+   "texte": "Le reste suit presque tout seul."
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "La règle des 2 minutes : la méthode la plus simple contre la procrastination.\n\nTon cerveau résiste aux grosses tâches. Il ne résiste pas à 2 minutes. Et une fois lancé, tu continues presque toujours.\n\nQuelle tâche tu vas commencer pendant 2 minutes ce soir ? 👇\n\nÉcris GO si tu commences aujourd'hui.\n\n📌 Enregistre ce post et teste-le demain matin.\n📤 Envoie-le à quelqu'un qui repousse tout.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#procrastination #productivite #astuces #habitudes #organisation"
+}

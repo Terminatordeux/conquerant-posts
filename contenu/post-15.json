@@ -1,0 +1,48 @@
+{
+ "date": "vendredi 11 décembre 2026",
+ "format": "Histoire",
+ "angle": "Procrastination",
+ "mot_cle": "GO",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "« JE COMMENCE <span class=a>LUNDI.</span> »",
+   "photo": "chaussures-course/2"
+  },
+  {
+   "type": "recit",
+   "html": "Chaque dimanche soir, elle se faisait la même promesse :<br>sport, lecture, projet. <span class=a>Lundi.</span>",
+   "photo": "lac-calme/6"
+  },
+  {
+   "type": "recit",
+   "html": "Et chaque lundi, il y avait une bonne raison.<br>La fatigue. Un imprévu. La semaine suivante.",
+   "photo": "bougie/3"
+  },
+  {
+   "type": "recit",
+   "html": "Un mercredi soir, elle comprend :<br>lundi n'a rien de magique.",
+   "photo": "horloge/4"
+  },
+  {
+   "type": "recit",
+   "html": "Elle fait 10 minutes de sport.<br><span class=a>Un mercredi.</span> Sans attendre.",
+   "photo": "salle-sport/1"
+  },
+  {
+   "type": "recit",
+   "html": "Un an plus tard, elle n'a presque jamais manqué une semaine.",
+   "photo": "chemin-foret/2"
+  },
+  {
+   "type": "resume",
+   "html": "LE MEILLEUR JOUR POUR COMMENCER, <span class=a>C'EST AUJOURD'HUI.</span>",
+   "photo": "plage-aube/2"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "« Je commence lundi. » La phrase qui repousse tout.\n\nLundi, le 1er du mois, le 1er janvier : on attend toujours une date parfaite. Elle n'existe pas. Le bon jour, c'est celui où tu décides.\n\nCombien de fois tu t'es dit « je commence lundi » ? 👇\n\nÉcris GO si tu commences aujourd'hui.\n\n📌 Enregistre ce post.\n📤 Envoie-le à quelqu'un qui commence toujours lundi.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#procrastination #motivation #sport #habitudes #passeralaction"
+}

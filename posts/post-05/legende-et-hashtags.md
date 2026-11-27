@@ -18,4 +18,4 @@ Qu'est-ce qui t'aide à te relever quand ça va mal ? 👇
 
 .
 .
-#resilience #motivation #mindset #serelever #confianceensoi #developpementpersonnel #perseverance #nejamaisabandonner #reussite #discipline #mentalité #motivationfrancaise #ambition #inspiration #force
+#resilience #motivation #mindset #citationdujour #nejamaisabandonner

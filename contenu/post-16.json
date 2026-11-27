@@ -1,0 +1,58 @@
+{
+ "date": "samedi 12 décembre 2026",
+ "format": "Liste",
+ "angle": "Se relever",
+ "mot_cle": "DÉCLIC",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "6 CHOSES À FAIRE APRÈS UN <span class=a>ÉCHEC</span>",
+   "photo": "phare/1"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Accepte ce que tu ressens",
+   "texte": "La déception est normale.<br>Ne la cache pas."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Prends du recul",
+   "texte": "Laisse passer une nuit<br>avant de juger la situation."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Sépare les faits de l'histoire",
+   "texte": "« J'ai raté ce projet »<br>n'est pas « je suis nul »."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Cherche la leçon",
+   "texte": "Qu'est-ce que tu ferais<br>différemment la prochaine fois ?"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Fais un petit pas",
+   "texte": "Une action concrète, même minuscule,<br>pour te remettre en mouvement."
+  },
+  {
+   "type": "point",
+   "n": "06",
+   "titre": "Recommence",
+   "texte": "Avec ce que tu sais maintenant.<br>Tu n'as jamais été aussi prêt."
+  },
+  {
+   "type": "resume",
+   "html": "UN ÉCHEC EST UNE <span class=a>INFORMATION,</span> PAS UN VERDICT."
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Un échec n'est pas un verdict. C'est une information.\n\nCe qui compte, ce n'est pas de ne jamais tomber. C'est de savoir quoi faire quand ça arrive. Voici 6 étapes, dans l'ordre.\n\nLaquelle t'aide le plus quand tu rates quelque chose ? 👇\n\nÉcris DÉCLIC si tu en avais besoin aujourd'hui.\n\n📌 Enregistre ce post pour ton prochain coup dur.\n📤 Envoie-le à quelqu'un qui vient d'échouer.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#echec #resilience #developpementpersonnel #motivation #mindset"
+}

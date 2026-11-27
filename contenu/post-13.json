@@ -1,0 +1,52 @@
+{
+ "date": "mercredi 9 décembre 2026",
+ "format": "Liste",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 PROMPTS POUR ORGANISER TA SEMAINE EN <span class=a>10 MINUTES</span>",
+   "photo": "carnet-cafe/3"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Vide ta tête",
+   "texte": "« Voici tout ce que j'ai à faire.<br>Classe-le par urgence et importance. »"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Planifie",
+   "texte": "« J'ai 2 h libres par soir.<br>Répartis ces tâches sur la semaine. »"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Découpe",
+   "texte": "« Découpe ce projet<br>en étapes de 30 minutes. »"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Anticipe",
+   "texte": "« Qu'est-ce qui risque de m'empêcher<br>de tenir ce planning ? »"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Fais le bilan",
+   "texte": "« Voici ce que j'ai fait cette semaine.<br>Qu'est-ce que je peux améliorer ? »"
+  },
+  {
+   "type": "resume",
+   "html": "UNE SEMAINE PLANIFIÉE EST UNE SEMAINE <span class=a>À MOITIÉ GAGNÉE.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "10 minutes le dimanche soir pour une semaine sous contrôle.\n\nCopie ces 5 prompts dans Claude ou une autre IA, adapte-les à ta situation, et laisse-la t'aider à y voir clair.\n\nTu planifies ta semaine, ou tu la subis ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post pour dimanche soir.\n📤 Envoie-le à quelqu'un qui est toujours débordé.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#prompts #claudeai #organisation #productivite #intelligenceartificielle"
+}

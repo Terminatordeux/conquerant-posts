@@ -18,4 +18,4 @@ Laquelle tu vas tester en premier ? 👇
 
 .
 .
-#intelligenceartificielle #ia #claude #productivite #motivation #mindset #organisation #gagnerdutemps #entrepreneur #outilsia #developpementpersonnel #ambition #reussite #discipline #motivationfrancaise
+#claudeai #intelligenceartificielle #productivite #organisation #astuces

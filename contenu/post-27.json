@@ -1,0 +1,48 @@
+{
+ "date": "mercredi 23 décembre 2026",
+ "format": "Histoire",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "SON LIVRE EN <span class=a>30 JOURS.</span>",
+   "photo": "machine-a-ecrire/4"
+  },
+  {
+   "type": "recit",
+   "html": "Depuis des années, elle avait une histoire en tête.<br>Elle n'arrivait jamais à dépasser le premier chapitre.",
+   "photo": "ecriture-main/2"
+  },
+  {
+   "type": "recit",
+   "html": "Cette fois, elle se fixe un défi :<br><span class=a>une heure par jour, pendant 30 jours.</span>",
+   "photo": "carnet-cafe/5"
+  },
+  {
+   "type": "recit",
+   "html": "Elle utilise une IA comme partenaire :<br>pour bâtir son plan, débloquer une scène, relire un chapitre.",
+   "photo": "clavier/2"
+  },
+  {
+   "type": "recit",
+   "html": "Les mots restent les siens.<br>L'IA l'aide surtout à ne jamais rester bloquée.",
+   "photo": "fenetre-lumiere/5"
+  },
+  {
+   "type": "recit",
+   "html": "Le 30e jour, elle écrit le mot <span class=a>« fin ».</span>",
+   "photo": "phare/3"
+  },
+  {
+   "type": "resume",
+   "html": "L'IA NE RÉALISE PAS TES RÊVES. ELLE T'AIDE À <span class=a>NE PAS T'ARRÊTER.</span>",
+   "photo": "nuit-etoiles/1"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Des années bloquée au premier chapitre. 30 jours pour finir.\n\nElle n'a pas laissé l'IA écrire à sa place. Elle s'en est servie comme d'un partenaire pour ne jamais rester bloquée.\n\nQuel projet tu aimerais enfin finir ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post.\n📤 Envoie-le à quelqu'un qui a un livre dans la tête.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#ecriture #intelligenceartificielle #ecrireunlivre #motivation #defi"
+}
