@@ -75,12 +75,13 @@ def attendre(conteneur):
 def main():
     aujourd_hui = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
     num = int(os.environ.get("POST_NUM") or (aujourd_hui - DEBUT).days + 1)
-    dossier = os.path.join(RACINE, "posts", f"post-{num:02d}")
+    nom = os.environ.get("POST_DIR") or f"post-{num:02d}"
+    dossier = os.path.join(RACINE, "posts", nom)
     marqueur = os.path.join(dossier, "publie.txt")
     if not os.path.isdir(dossier):
         sys.exit(f"Pas de dossier {dossier} : rien à publier aujourd'hui.")
     if os.path.exists(marqueur):
-        print(f"post-{num:02d} déjà publié, je ne fais rien.")
+        print(f"{nom} déjà publié, je ne fais rien.")
         return
 
     images = slides(dossier)
@@ -88,8 +89,8 @@ def main():
         sys.exit(f"Un carrousel demande 2 à 10 images, trouvé {len(images)}")
     texte = legende(dossier)
     base = (f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/"
-            f"{os.environ.get('BRANCHE', 'main')}/posts/post-{num:02d}/")
-    print(f"post-{num:02d} : {len(images)} images, légende de {len(texte)} caractères")
+            f"{os.environ.get('BRANCHE', 'main')}/posts/{nom}/")
+    print(f"{nom} : {len(images)} images, légende de {len(texte)} caractères")
 
     if os.environ.get("DRY_RUN") == "1":
         moi = appel("GET", IG_USER_ID, fields="username")

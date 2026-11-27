@@ -8,6 +8,9 @@ on:
       post_num:
         description: "Numéro de post à forcer (vide = post du jour)"
         required: false
+      post_dir:
+        description: "Dossier à publier dans posts/ (ex. ce-soir-1), prioritaire sur le numéro"
+        required: false
       dry_run:
         description: "1 = vérifier sans publier"
         required: false
@@ -39,6 +42,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           POST_NUM: ${{ inputs.post_num }}
+          POST_DIR: ${{ inputs.post_dir }}
           DRY_RUN: ${{ inputs.dry_run }}
           BRANCHE: ${{ env.REF_IMAGES }}
         run: |
