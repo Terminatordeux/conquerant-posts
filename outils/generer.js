@@ -50,30 +50,34 @@ function corps(s0, motCle) {
 }
 
 async function generer(page, num) {
-  const nn = String(num).padStart(2, '0');
-  const src = path.join(RACINE, 'contenu', `post-${nn}.json`);
+  // Un numéro (2) -> post-02 ; un nom (ce-soir-1) -> dossier hors numérotation.
+  const estNum = /^\d+$/.test(String(num));
+  const nn = estNum ? String(num).padStart(2, '0') : String(num);
+  const nom = estNum ? `post-${nn}` : nn;
+  const prefixe = estNum ? `post${nn}` : nn;
+  const src = path.join(RACINE, 'contenu', `${nom}.json`);
   const c = JSON.parse(fs.readFileSync(src, 'utf8'));
-  const dossier = path.join(RACINE, 'posts', `post-${nn}`);
+  const dossier = path.join(RACINE, 'posts', nom);
   fs.mkdirSync(dossier, { recursive: true });
   for (const f of fs.readdirSync(dossier)) if (/slide\d+\.(png|jpe?g)$/i.test(f)) fs.unlinkSync(path.join(dossier, f));
   const total = c.slides.length;
-  if (total < 2 || total > 10) throw new Error(`post-${nn} : il faut 2 à 10 slides`);
+  if (total < 2 || total > 10) throw new Error(`${nom} : il faut 2 à 10 slides`);
   for (let i = 0; i < total; i++) {
     const s = c.slides[i];
     const pied = s.type === 'cta' ? '' : `<div class=h>${HANDLE}</div><div class=ar>→</div>`;
     await page.setContent(`<html><head><style>${CSS}</style></head><body><div class=pg>${i + 1}/${total}</div>${corps(s, c.mot_cle)}${pied}</body></html>`);
     await page.evaluate(() => document.fonts.ready);
     const deborde = await page.evaluate(() => [...document.querySelectorAll('.wrap')].some(w => w.scrollHeight > w.clientHeight + 2));
-    if (deborde) throw new Error(`post-${nn} slide ${i + 1} : le texte déborde, raccourcis-le`);
-    await page.screenshot({ path: path.join(dossier, `post${nn}-slide${i + 1}.png`) });
+    if (deborde) throw new Error(`${nom} slide ${i + 1} : le texte déborde, raccourcis-le`);
+    await page.screenshot({ path: path.join(dossier, `${prefixe}-slide${i + 1}.png`) });
   }
-  const md = `# Post ${num} — ${c.date}\n\nFormat : ${c.format} (${total} visuels). Angle : ${c.angle}. Mot-clé : ${c.mot_cle}.\n\n## Légende\n\n${c.legende.trim()}\n\n.\n.\n${c.hashtags.trim()}\n`;
+  const md = `# ${estNum ? 'Post ' + num : nom} — ${c.date}\n\nFormat : ${c.format} (${total} visuels). Angle : ${c.angle}. Mot-clé : ${c.mot_cle}.\n\n## Légende\n\n${c.legende.trim()}\n\n.\n.\n${c.hashtags.trim()}\n`;
   fs.writeFileSync(path.join(dossier, 'legende-et-hashtags.md'), md);
-  console.log(`post-${nn} : ${total} slides générées`);
+  console.log(`${nom} : ${total} slides générées`);
 }
 
 (async () => {
-  const nums = process.argv.slice(2).map(Number);
+  const nums = process.argv.slice(2);
   if (!nums.length) { console.error('Usage : node outils/generer.js <numéro> [...]'); process.exit(1); }
   const b = await chromium.launch();
   const page = await b.newPage({ viewport: { width: 1080, height: 1350 } });
