@@ -14,3 +14,31 @@ escaliers | stairs climbing
 boxeur | boxing training
 ocean-tempete | stormy sea waves
 foret-brume | misty forest
+ville-aube | city skyline sunrise
+nuit-etoiles | starry night sky milky way
+chemin-foret | forest path sunlight
+desert-route | desert road
+plage-aube | beach sunrise
+neige-sommet | snowy mountain peak
+pont-brouillard | bridge fog
+salle-sport | gym dumbbells
+chaussures-course | running shoes
+carnet-cafe | coffee cup notebook
+horloge | clock
+agenda | planner calendar desk
+ecran-code | computer screen code
+clavier | laptop keyboard closeup
+bougie | candle flame dark
+phare | lighthouse
+vague | ocean wave
+lac-calme | calm lake reflection mountains
+feu-camp | campfire night
+fenetre-lumiere | sunlight window room
+rue-pluie | rainy street night
+sommet-nuages | above the clouds
+champ-coucher | field sunset
+voie-ferree | railway tracks
+panier-basket | basketball hoop
+lumieres-noel | christmas lights bokeh
+feu-artifice | fireworks night
+ecriture-main | hand writing notebook
