@@ -61,15 +61,15 @@ def slides(dossier):
     return noms
 
 
-def attendre(conteneur, essais=30):
-    for _ in range(essais):
+def attendre(conteneur):
+    for _ in range(30):
         etat = appel("GET", conteneur, fields="status_code").get("status_code")
         if etat == "FINISHED":
             return
         if etat in ("ERROR", "EXPIRED"):
             sys.exit(f"Conteneur {conteneur} en état {etat}")
         time.sleep(5)
-    sys.exit(f"Conteneur {conteneur} pas prêt après {essais * 5} s")
+    sys.exit(f"Conteneur {conteneur} pas prêt après 150 s")
 
 
 def main():
@@ -84,14 +84,13 @@ def main():
         print(f"{nom} déjà publié, je ne fais rien.")
         return
 
-    reel = os.path.exists(os.path.join(dossier, "reel.mp4"))
     images = slides(dossier)
-    if not reel and not 2 <= len(images) <= 10:
+    if not 2 <= len(images) <= 10:
         sys.exit(f"Un carrousel demande 2 à 10 images, trouvé {len(images)}")
     texte = legende(dossier)
     base = (f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/"
             f"{os.environ.get('BRANCHE', 'main')}/posts/{nom}/")
-    print(f"{nom} : {'Reel' if reel else f'{len(images)} images'}, légende de {len(texte)} caractères")
+    print(f"{nom} : {len(images)} images, légende de {len(texte)} caractères")
 
     if os.environ.get("DRY_RUN") == "1":
         moi = appel("GET", IG_USER_ID, fields="username")
@@ -103,26 +102,14 @@ def main():
 
     moi = appel("GET", IG_USER_ID, fields="username")
     uid = IG_USER_ID
-    if reel:
-        c = appel("POST", f"{uid}/media", media_type="REELS", video_url=base + "reel.mp4",
-                  caption=texte, share_to_feed="true")
-        attendre(c["id"], essais=60)
-        if os.environ.get("DRY_RUN") == "2":
-            print(f"DRY_RUN=2 : conteneur Reel {c['id']} prêt, non publié.")
-            return
-        creation = c["id"]
-    else:
-        creation = None
     enfants = []
-    for img in ([] if reel else images):
+    for img in images:
         c = appel("POST", f"{uid}/media", image_url=base + urllib.parse.quote(img), is_carousel_item="true")
         attendre(c["id"])
         enfants.append(c["id"])
-    if not reel:
-        carrousel = appel("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(enfants), caption=texte)
-        attendre(carrousel["id"])
-        creation = carrousel["id"]
-    pub = appel("POST", f"{uid}/media_publish", creation_id=creation)
+    carrousel = appel("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(enfants), caption=texte)
+    attendre(carrousel["id"])
+    pub = appel("POST", f"{uid}/media_publish", creation_id=carrousel["id"])
     lien = appel("GET", pub["id"], fields="permalink").get("permalink", "")
     with open(marqueur, "w", encoding="utf-8") as f:
         f.write(f"{dt.datetime.now(ZoneInfo('Europe/Paris')).isoformat()} {pub['id']} {lien}\n")

@@ -11,12 +11,8 @@ on:
       post_dir:
         description: "Dossier à publier dans posts/ (ex. ce-soir-1), prioritaire sur le numéro"
         required: false
-      format:
-        description: "reel, carrousel ou auto (auto = Reel si REELS_ACTIFS existe)"
-        required: false
-        default: "auto"
       dry_run:
-        description: "1 = vérifier sans publier ; 2 = préparer le Reel chez Instagram sans publier"
+        description: "1 = vérifier sans publier"
         required: false
         default: "0"
 
@@ -33,20 +29,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Préparer les médias (JPEG, Reel avec musique)
-        env:
-          POST_NUM: ${{ inputs.post_num }}
-          POST_DIR: ${{ inputs.post_dir }}
-          FORMAT: ${{ inputs.format }}
+      - name: Convertir les slides PNG en JPEG (format exigé par Instagram)
         run: |
-          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install --quiet pillow
           python scripts/convertir.py
-          python scripts/preparer_reel.py
           git config user.name "publication-auto"
           git config user.email "actions@users.noreply.github.com"
           git add -A posts
-          git diff --cached --quiet || (git commit -m "Médias préparés (JPEG / Reel)" && git push)
+          git diff --cached --quiet || (git commit -m "Slides converties en JPEG" && git push)
           echo "REF_IMAGES=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Publier
         env:
