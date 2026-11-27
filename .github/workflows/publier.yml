@@ -1,0 +1,42 @@
+name: Publier le post du jour
+
+on:
+  schedule:
+    - cron: "15 17 * * *"   # 18 h 15 à Paris en hiver (GitHub peut décaler de quelques minutes)
+  workflow_dispatch:
+    inputs:
+      post_num:
+        description: "Numéro de post à forcer (vide = post du jour)"
+        required: false
+      dry_run:
+        description: "1 = vérifier sans publier"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency: publication
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publier
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          POST_NUM: ${{ inputs.post_num }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          BRANCHE: ${{ github.ref_name }}
+        run: python scripts/publier.py
+      - name: Marquer comme publié
+        if: success()
+        run: |
+          git config user.name "publication-auto"
+          git config user.email "actions@users.noreply.github.com"
+          git add posts/*/publie.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Post publié" && git push)

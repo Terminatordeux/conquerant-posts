@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Publie le carrousel du jour sur Instagram (API Instagram avec connexion Instagram).
+
+Variables d'environnement :
+  IG_TOKEN           token longue durée (secret GitHub, jamais en clair)
+  GITHUB_REPOSITORY  owner/repo, fourni par GitHub Actions (sert aux URL publiques des images)
+  BRANCHE            branche qui héberge les images (défaut : main)
+  POST_NUM           numéro de post à forcer (optionnel)
+  DRY_RUN            "1" pour tout vérifier sans publier
+"""
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from zoneinfo import ZoneInfo
+
+API = "https://graph.instagram.com/v21.0"
+DEBUT = dt.date(2026, 11, 27)  # post-01
+RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def appel(methode, chemin, **params):
+    params["access_token"] = os.environ["IG_TOKEN"]
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{chemin}"
+    if methode == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        corps = e.read().decode(errors="replace")
+        sys.exit(f"Erreur API {e.code} sur {chemin} : {corps}")
+
+
+def legende(dossier):
+    texte = open(os.path.join(dossier, "legende-et-hashtags.md"), encoding="utf-8").read()
+    m = re.search(r"^## L[ée]gende[^\n]*\n(.*?)(?=^## |\Z)", texte, re.S | re.M)
+    if not m:
+        sys.exit("Section « ## Légende » introuvable dans legende-et-hashtags.md")
+    return m.group(1).strip()
+
+
+def slides(dossier):
+    noms = [f for f in os.listdir(dossier) if re.search(r"slide-?\d+\.(png|jpe?g)$", f, re.I)]
+    noms.sort(key=lambda f: int(re.search(r"slide-?(\d+)", f, re.I).group(1)))
+    return noms
+
+
+def attendre(conteneur):
+    for _ in range(30):
+        etat = appel("GET", conteneur, fields="status_code").get("status_code")
+        if etat == "FINISHED":
+            return
+        if etat in ("ERROR", "EXPIRED"):
+            sys.exit(f"Conteneur {conteneur} en état {etat}")
+        time.sleep(5)
+    sys.exit(f"Conteneur {conteneur} pas prêt après 150 s")
+
+
+def main():
+    aujourd_hui = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
+    num = int(os.environ.get("POST_NUM") or (aujourd_hui - DEBUT).days + 1)
+    dossier = os.path.join(RACINE, "posts", f"post-{num:02d}")
+    marqueur = os.path.join(dossier, "publie.txt")
+    if not os.path.isdir(dossier):
+        sys.exit(f"Pas de dossier {dossier} : rien à publier aujourd'hui.")
+    if os.path.exists(marqueur):
+        print(f"post-{num:02d} déjà publié, je ne fais rien.")
+        return
+
+    images = slides(dossier)
+    if not 2 <= len(images) <= 10:
+        sys.exit(f"Un carrousel demande 2 à 10 images, trouvé {len(images)}")
+    texte = legende(dossier)
+    base = (f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/"
+            f"{os.environ.get('BRANCHE', 'main')}/posts/post-{num:02d}/")
+    print(f"post-{num:02d} : {len(images)} images, légende de {len(texte)} caractères")
+
+    if os.environ.get("DRY_RUN") == "1":
+        moi = appel("GET", "me", fields="user_id,username")
+        print(f"Compte : @{moi.get('username')}. Images : {[base + i for i in images]}")
+        print("DRY_RUN : rien n'est publié.")
+        return
+
+    moi = appel("GET", "me", fields="user_id,username")
+    uid = moi["user_id"]
+    enfants = []
+    for img in images:
+        c = appel("POST", f"{uid}/media", image_url=base + urllib.parse.quote(img), is_carousel_item="true")
+        attendre(c["id"])
+        enfants.append(c["id"])
+    carrousel = appel("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(enfants), caption=texte)
+    attendre(carrousel["id"])
+    pub = appel("POST", f"{uid}/media_publish", creation_id=carrousel["id"])
+    lien = appel("GET", pub["id"], fields="permalink").get("permalink", "")
+    with open(marqueur, "w", encoding="utf-8") as f:
+        f.write(f"{dt.datetime.now(ZoneInfo('Europe/Paris')).isoformat()} {pub['id']} {lien}\n")
+    print(f"Publié sur @{moi.get('username')} : {lien}")
+
+
+if __name__ == "__main__":
+    main()
