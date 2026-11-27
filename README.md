@@ -8,3 +8,11 @@ Publication automatique des carrousels de @conquerant.mindset via l'API Instagra
 - Secret requis : `IG_TOKEN` (Settings → Secrets and variables → Actions). Jamais dans le code.
 - Lancer à la main : onglet Actions → « Publier le post du jour » → Run workflow (numéro de post, dry_run = 1 pour tester).
 - Token : utilisateur système Meta (app « Conquerant Publication », portefeuille Vincent 99), sans date d'expiration, API graph.facebook.com.
+
+## Préparer les posts suivants
+
+- Le contenu de chaque post est dans `contenu/post-NN.json` (date, format, angle, mot-clé, slides, légende, hashtags).
+- `NODE_PATH=$(npm root -g) node outils/generer.js NN` génère `posts/post-NN/` : les slides PNG 1080 x 1350 au template de la page et `legende-et-hashtags.md`.
+- Types de slides : `accroche`, `point` (n, titre, texte), `recit`, `citation`, `resume` (html, texte), `cta` (texte selon le mot-clé GO, IA ou DÉCLIC).
+- Le générateur refuse une slide dont le texte déborde : raccourcis le texte.
+- Une tâche planifiée Claude prépare chaque jour les posts pour garder 4 jours d'avance.

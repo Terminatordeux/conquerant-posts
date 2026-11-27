@@ -1,0 +1,63 @@
+{
+ "date": "lundi 30 novembre 2026",
+ "format": "Liste",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "7 TÂCHES QUE <span class=a>CLAUDE</span> PEUT FAIRE À TA PLACE"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Trier tes mails",
+   "texte": "Colle-les et demande :<br>lesquels exigent une réponse aujourd'hui ?"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Planifier ta semaine",
+   "texte": "Donne tes tâches et tes horaires.<br>Il te rend un planning réaliste."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Résumer un long document",
+   "texte": "20 pages en 5 points clés,<br>en une minute."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Écrire tes messages difficiles",
+   "texte": "Relance, refus, négociation :<br>il trouve le ton juste."
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Préparer tes réunions",
+   "texte": "Ordre du jour, questions à poser,<br>décisions à prendre."
+  },
+  {
+   "type": "point",
+   "n": "06",
+   "titre": "Trouver des idées",
+   "texte": "Cadeaux, contenus, noms de projet :<br>20 pistes en quelques secondes."
+  },
+  {
+   "type": "point",
+   "n": "07",
+   "titre": "T'aider à apprendre",
+   "texte": "Il t'explique un sujet simplement,<br>puis il te pose des questions."
+  },
+  {
+   "type": "resume",
+   "html": "L'IA NE TRAVAILLE PAS À TA PLACE. ELLE TE <span class=a>REND DU TEMPS.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Une heure de gagnée par jour, c'est 365 heures par an. Pour ton projet, ton sport, ta famille.\n\nClaude (l'IA d'Anthropic) peut déjà faire ces 7 tâches à ta place. Le secret : lui donner du contexte et lui dire exactement ce que tu attends.\n\nLaquelle tu vas tester en premier ? 👇\n\nÉcris IA si tu veux mes prompts pour chacune.\n\n📌 Enregistre ce post pour le tester cette semaine.\n📤 Envoie-le à quelqu'un qui manque toujours de temps.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#intelligenceartificielle #ia #claude #productivite #motivation #mindset #organisation #gagnerdutemps #entrepreneur #outilsia #developpementpersonnel #ambition #reussite #discipline #motivationfrancaise"
+}

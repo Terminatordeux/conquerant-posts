@@ -1,0 +1,81 @@
+// Génère les slides PNG (1080x1350) et la légende d'un post à partir de contenu/post-NN.json.
+// Usage : node outils/generer.js 2            -> posts/post-02/
+//         node outils/generer.js 2 3 4         -> plusieurs posts
+// Nécessite Playwright (require('playwright')) et Chromium.
+const { chromium } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+
+const RACINE = path.dirname(__dirname);
+const POLICE = fs.readFileSync(path.join(__dirname, 'montserrat.woff2')).toString('base64');
+const HANDLE = '@conquerant.mindset';
+
+const CTA = {
+  GO: "COMMENTE <span class=a>GO</span><br>SI TU COMMENCES<br>AUJOURD'HUI.",
+  IA: "COMMENTE <span class=a>IA</span><br>SI TU VEUX<br>LA SUITE.",
+  'DÉCLIC': "COMMENTE <span class=a>DÉCLIC</span><br>SI TU EN AVAIS<br>BESOIN AUJOURD'HUI.",
+};
+
+const CSS = `@font-face{font-family:M;src:url(data:font/woff2;base64,${POLICE}) format('woff2');font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:#0B0B0B;font-family:M;color:#F5F5F0;position:relative;overflow:hidden}
+.pg{position:absolute;top:80px;right:90px;font-size:30px;font-weight:500;color:#9A9A9A}
+.h{position:absolute;bottom:80px;left:90px;font-size:32px;font-weight:500;color:#9A9A9A}
+.ar{position:absolute;bottom:72px;right:90px;font-size:48px;color:#E8A33D}
+.a{color:#E8A33D}
+.wrap{position:absolute;left:90px;right:90px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+.top{justify-content:flex-start;padding-top:250px}
+.hook{font-weight:800;font-size:104px;line-height:1.08;text-transform:uppercase;letter-spacing:-1px}
+.num{font-weight:800;font-size:170px;color:#E8A33D;line-height:1;margin-bottom:60px}
+.t{font-weight:800;font-size:76px;line-height:1.12;margin-bottom:50px;text-transform:uppercase}
+.d{font-weight:500;font-size:42px;line-height:1.5;color:#9A9A9A}
+.big{font-weight:800;font-size:90px;line-height:1.12;margin-bottom:56px;text-transform:uppercase}
+.recit{font-weight:600;font-size:58px;line-height:1.35}
+.citation{font-weight:800;font-size:86px;line-height:1.18;text-align:left}
+.sign{margin-top:70px;font-weight:500;font-size:36px;color:#9A9A9A}`;
+
+const fine = t => (t || '').replace(/ ([?!:;»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;');
+
+function corps(s0, motCle) {
+  const s = Object.fromEntries(Object.entries(s0).map(([k, v]) => [k, typeof v === 'string' && k !== 'type' ? fine(v) : v]));
+  switch (s.type) {
+    case 'accroche': return `<div class=wrap><div class=hook>${s.html}</div></div>`;
+    case 'point': return `<div class="wrap top"><div class=num>${s.n}</div><div class=t>${s.titre}</div><div class=d>${s.texte || ''}</div></div>`;
+    case 'recit': return `<div class=wrap><div class=recit>${s.html}</div></div>`;
+    case 'resume': return `<div class=wrap><div class=big>${s.html}</div>${s.texte ? `<div class=d>${s.texte}</div>` : ''}</div>`;
+    case 'citation': return `<div class=wrap><div class=citation>${s.html}</div><div class=sign>— ${HANDLE}</div></div>`;
+    case 'cta': return `<div class=wrap><div class=big>${s.html || CTA[motCle]}</div><div class=d>Enregistre ce post pour le relire.<br>Partage à quelqu'un qui en a besoin.<br>Abonne-toi : <span class=a>${HANDLE}</span></div></div>`;
+    default: throw new Error('type de slide inconnu : ' + s.type);
+  }
+}
+
+async function generer(page, num) {
+  const nn = String(num).padStart(2, '0');
+  const src = path.join(RACINE, 'contenu', `post-${nn}.json`);
+  const c = JSON.parse(fs.readFileSync(src, 'utf8'));
+  const dossier = path.join(RACINE, 'posts', `post-${nn}`);
+  fs.mkdirSync(dossier, { recursive: true });
+  for (const f of fs.readdirSync(dossier)) if (/slide\d+\.(png|jpe?g)$/i.test(f)) fs.unlinkSync(path.join(dossier, f));
+  const total = c.slides.length;
+  if (total < 2 || total > 10) throw new Error(`post-${nn} : il faut 2 à 10 slides`);
+  for (let i = 0; i < total; i++) {
+    const s = c.slides[i];
+    const pied = s.type === 'cta' ? '' : `<div class=h>${HANDLE}</div><div class=ar>→</div>`;
+    await page.setContent(`<html><head><style>${CSS}</style></head><body><div class=pg>${i + 1}/${total}</div>${corps(s, c.mot_cle)}${pied}</body></html>`);
+    await page.evaluate(() => document.fonts.ready);
+    const deborde = await page.evaluate(() => [...document.querySelectorAll('.wrap')].some(w => w.scrollHeight > w.clientHeight + 2));
+    if (deborde) throw new Error(`post-${nn} slide ${i + 1} : le texte déborde, raccourcis-le`);
+    await page.screenshot({ path: path.join(dossier, `post${nn}-slide${i + 1}.png`) });
+  }
+  const md = `# Post ${num} — ${c.date}\n\nFormat : ${c.format} (${total} visuels). Angle : ${c.angle}. Mot-clé : ${c.mot_cle}.\n\n## Légende\n\n${c.legende.trim()}\n\n.\n.\n${c.hashtags.trim()}\n`;
+  fs.writeFileSync(path.join(dossier, 'legende-et-hashtags.md'), md);
+  console.log(`post-${nn} : ${total} slides générées`);
+}
+
+(async () => {
+  const nums = process.argv.slice(2).map(Number);
+  if (!nums.length) { console.error('Usage : node outils/generer.js <numéro> [...]'); process.exit(1); }
+  const b = await chromium.launch();
+  const page = await b.newPage({ viewport: { width: 1080, height: 1350 } });
+  try { for (const n of nums) await generer(page, n); } finally { await b.close(); }
+})().catch(e => { console.error(e.message); process.exit(1); });
