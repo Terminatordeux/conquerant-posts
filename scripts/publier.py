@@ -19,15 +19,22 @@ import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
-API = "https://graph.instagram.com/v21.0"
+IG_USER_ID = "17841477622054718"  # @conquerant.mindset
+
+
+def base_api():
+    # Token Instagram (IGAA…) -> graph.instagram.com ; token Facebook/utilisateur système (EAA…) -> graph.facebook.com
+    if os.environ["IG_TOKEN"].strip().startswith("IG"):
+        return "https://graph.instagram.com/v21.0"
+    return "https://graph.facebook.com/v21.0"
 DEBUT = dt.date(2026, 11, 27)  # post-01
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def appel(methode, chemin, **params):
-    params["access_token"] = os.environ["IG_TOKEN"]
+    params["access_token"] = os.environ["IG_TOKEN"].strip()
     data = urllib.parse.urlencode(params).encode()
-    url = f"{API}/{chemin}"
+    url = f"{base_api()}/{chemin}"
     if methode == "GET":
         req = urllib.request.Request(url + "?" + data.decode())
     else:
@@ -85,13 +92,15 @@ def main():
     print(f"post-{num:02d} : {len(images)} images, légende de {len(texte)} caractères")
 
     if os.environ.get("DRY_RUN") == "1":
-        moi = appel("GET", "me", fields="user_id,username")
-        print(f"Compte : @{moi.get('username')}. Images : {[base + i for i in images]}")
+        moi = appel("GET", IG_USER_ID, fields="username")
+        print(f"API : {base_api()} ; compte : @{moi.get('username')}")
+        for i in images:
+            print("  ", base + i)
         print("DRY_RUN : rien n'est publié.")
         return
 
-    moi = appel("GET", "me", fields="user_id,username")
-    uid = moi["user_id"]
+    moi = appel("GET", IG_USER_ID, fields="username")
+    uid = IG_USER_ID
     enfants = []
     for img in images:
         c = appel("POST", f"{uid}/media", image_url=base + urllib.parse.quote(img), is_carousel_item="true")
