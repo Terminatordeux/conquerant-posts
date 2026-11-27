@@ -6,7 +6,8 @@
  "slides": [
   {
    "type": "accroche",
-   "html": "7 TÂCHES QUE <span class=a>CLAUDE</span> PEUT FAIRE À TA PLACE"
+   "html": "7 TÂCHES QUE <span class=a>CLAUDE</span> PEUT FAIRE À TA PLACE",
+   "photo": "ville-nuit/4"
   },
   {
    "type": "point",

@@ -32,12 +32,16 @@ body{width:1080px;height:1350px;background:#0B0B0B;font-family:M;color:#F5F5F0;p
 .big{font-weight:800;font-size:90px;line-height:1.12;margin-bottom:56px;text-transform:uppercase}
 .recit{font-weight:600;font-size:58px;line-height:1.35}
 .citation{font-weight:800;font-size:86px;line-height:1.18;text-align:left}
-.sign{margin-top:70px;font-weight:500;font-size:36px;color:#9A9A9A}`;
+.sign{margin-top:70px;font-weight:500;font-size:36px;color:#9A9A9A}
+body.photo{background-size:cover;background-position:center}
+body.photo .voile{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.55) 0%,rgba(11,11,11,.70) 50%,rgba(11,11,11,.88) 100%)}
+body.photo .d,body.photo .sign,body.photo .h,body.photo .pg{color:#D6D6D6}
+body.photo .hook,body.photo .big,body.photo .citation,body.photo .recit,body.photo .t{text-shadow:0 4px 28px rgba(0,0,0,.65)}`;
 
 const fine = t => (t || '').replace(/ ([?!:;»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;');
 
 function corps(s0, motCle) {
-  const s = Object.fromEntries(Object.entries(s0).map(([k, v]) => [k, typeof v === 'string' && k !== 'type' ? fine(v) : v]));
+  const s = Object.fromEntries(Object.entries(s0).map(([k, v]) => [k, typeof v === 'string' && k !== 'type' && k !== 'photo' ? fine(v) : v]));
   switch (s.type) {
     case 'accroche': return `<div class=wrap><div class=hook>${s.html}</div></div>`;
     case 'point': return `<div class="wrap top"><div class=num>${s.n}</div><div class=t>${s.titre}</div><div class=d>${s.texte || ''}</div></div>`;
@@ -65,8 +69,12 @@ async function generer(page, num) {
   for (let i = 0; i < total; i++) {
     const s = c.slides[i];
     const pied = s.type === 'cta' ? '' : `<div class=h>${HANDLE}</div><div class=ar>→</div>`;
-    await page.setContent(`<html><head><style>${CSS}</style></head><body><div class=pg>${i + 1}/${total}</div>${corps(s, c.mot_cle)}${pied}</body></html>`);
+    // slide.photo = "nom-court/N" -> medias/candidats/nom-court/N.jpg en fond assombri (photos CC0 / domaine public).
+    const fond = s.photo ? fs.readFileSync(path.join(RACINE, 'medias', 'candidats', s.photo + '.jpg')).toString('base64') : null;
+    const ouvre = fond ? `<body class=photo style="background-image:url(data:image/jpeg;base64,${fond})"><div class=voile></div>` : '<body>';
+    await page.setContent(`<html><head><style>${CSS}</style></head>${ouvre}<div class=pg>${i + 1}/${total}</div>${corps(s, c.mot_cle)}${pied}</body></html>`);
     await page.evaluate(() => document.fonts.ready);
+    if (fond) await page.waitForTimeout(150);
     const deborde = await page.evaluate(() => [...document.querySelectorAll('.wrap')].some(w => w.scrollHeight > w.clientHeight + 2));
     if (deborde) throw new Error(`${nom} slide ${i + 1} : le texte déborde, raccourcis-le`);
     await page.screenshot({ path: path.join(dossier, `${prefixe}-slide${i + 1}.png`) });

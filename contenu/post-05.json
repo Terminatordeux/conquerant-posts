@@ -6,12 +6,14 @@
  "slides": [
   {
    "type": "citation",
-   "html": "Tomber n'est pas un échec.<br><span class=a>Rester au sol</span>, si."
+   "html": "Tomber n'est pas un échec.<br><span class=a>Rester au sol</span>, si.",
+   "photo": "montagne-sommet/1"
   },
   {
    "type": "resume",
    "html": "RELÈVE-TOI. <span class=a>MÊME LENTEMENT.</span>",
-   "texte": "Personne ne te demande d'aller vite.<br>Juste de te relever."
+   "texte": "Personne ne te demande d'aller vite.<br>Juste de te relever.",
+   "photo": "route-vide/1"
   },
   {
    "type": "cta"

@@ -11,6 +11,9 @@ Un post par jour, publié automatiquement à 18 h 15 (heure de Paris). Post NN =
 - Citations originales uniquement. Ne jamais attribuer une phrase à une célébrité sans source sûre.
 - Les histoires sont de courts récits inventés, sauf quand elles nomment une personne réelle : alors uniquement des faits vérifiés.
 - Légende : 1re ligne = accroche, 2 à 3 phrases courtes, une question pour les commentaires, « Écris <MOT-CLÉ> si… », puis les 3 lignes 📌 Enregistre / 📤 Envoie-le à quelqu'un qui… / ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset. 15 hashtags français liés à l'angle.
+- Photos (consigne de Vincent, 28/11) : au moins 2 posts sur 3 avec de vraies photos. Règle : les citations et les histoires ont une photo en fond sur toutes les slides sauf la dernière (cta) ; les listes ont une photo sur l'accroche. Champ `"photo": "nom-court/N"` dans la slide, qui pointe vers `medias/candidats/nom-court/N.jpg`.
+- Photos uniquement libres de droits (CC0 ou domaine public) via `medias/recherches.txt` et le workflow « Chercher des photos libres de droits ». Préférer les photos verticales, sans visage reconnaissable, sans texte ni logo, d'ambiance (route, montagne, ville la nuit, pluie, bureau, livres, lever de soleil, forêt). Ne pas réutiliser la même photo deux jours de suite.
+- Pas de musique, pas de Reels : on reste en carrousels d'images (décision de Vincent, 28/11).
 - Une seule idée par slide, un seul mot ou groupe de mots en orange (`<span class=a>…</span>`) par slide.
 
 ## Les 30 posts

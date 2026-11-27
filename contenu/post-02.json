@@ -6,12 +6,14 @@
  "slides": [
   {
    "type": "citation",
-   "html": "L'IA ne te remplacera pas.<br><span class=a>Quelqu'un qui l'utilise</span>, peut-être."
+   "html": "L'IA ne te remplacera pas.<br><span class=a>Quelqu'un qui l'utilise</span>, peut-être.",
+   "photo": "bureau-nuit/1"
   },
   {
    "type": "resume",
    "html": "COMMENCE <span class=a>PETIT.</span>",
-   "texte": "10 minutes par jour avec une IA.<br>Dans 3 mois, tu auras de l'avance."
+   "texte": "10 minutes par jour avec une IA.<br>Dans 3 mois, tu auras de l'avance.",
+   "photo": "route-vide/3"
   },
   {
    "type": "cta"

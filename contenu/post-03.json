@@ -6,28 +6,34 @@
  "slides": [
   {
    "type": "accroche",
-   "html": "REFUSÉE PAR <span class=a>12</span> ÉDITEURS."
+   "html": "REFUSÉE PAR <span class=a>12</span> ÉDITEURS.",
+   "photo": "machine-a-ecrire/4"
   },
   {
    "type": "recit",
-   "html": "Une mère célibataire écrit un roman, souvent dans des cafés d'Édimbourg."
+   "html": "Une mère célibataire écrit un roman, souvent dans des cafés d'Édimbourg.",
+   "photo": "machine-a-ecrire/3"
   },
   {
    "type": "recit",
-   "html": "Elle l'envoie aux maisons d'édition.<br>Réponse : non.<br><span class=a>Douze fois.</span>"
+   "html": "Elle l'envoie aux maisons d'édition.<br>Réponse : non.<br><span class=a>Douze fois.</span>",
+   "photo": "pluie-fenetre/5"
   },
   {
    "type": "recit",
-   "html": "Elle continue d'envoyer son manuscrit.<br>Un petit éditeur, Bloomsbury, finit par dire oui."
+   "html": "Elle continue d'envoyer son manuscrit.<br>Un petit éditeur, Bloomsbury, finit par dire oui.",
+   "photo": "livres-pile/1"
   },
   {
    "type": "recit",
-   "html": "Le livre sort en 1997.<br>Son titre :<br><span class=a>Harry Potter à l'école des sorciers.</span>"
+   "html": "Le livre sort en 1997.<br>Son titre :<br><span class=a>Harry Potter à l'école des sorciers.</span>",
+   "photo": "lever-soleil/1"
   },
   {
    "type": "resume",
    "html": "UN REFUS N'EST PAS UNE <span class=a>RÉPONSE DÉFINITIVE.</span>",
-   "texte": "C'est juste une étape de ton histoire."
+   "texte": "C'est juste une étape de ton histoire.",
+   "photo": "route-vide/6"
   },
   {
    "type": "cta"
