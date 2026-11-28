@@ -7,30 +7,34 @@
   {
    "type": "accroche",
    "html": "LES 3 SIGNES DE <span class=a>FEU</span> EN AMOUR",
-   "photo": "ciel-etoile/4"
+   "photo": "element-feu/4"
   },
   {
    "type": "point",
    "n": "01",
    "titre": "Bélier",
-   "texte": "On le dit direct et passionné.<br>Il fonce quand il aime."
+   "texte": "On le dit direct et passionné.<br>Il fonce quand il aime.",
+   "photo": "constellations/belier"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Lion",
-   "texte": "On le dit généreux et fier.<br>Il aime être admiré, et admirer."
+   "texte": "On le dit généreux et fier.<br>Il aime être admiré, et admirer.",
+   "photo": "constellations/lion"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Sagittaire",
-   "texte": "On le dit libre et joyeux.<br>Il veut un partenaire d'aventure."
+   "texte": "On le dit libre et joyeux.<br>Il veut un partenaire d'aventure.",
+   "photo": "constellations/sagittaire"
   },
   {
    "type": "resume",
    "html": "BEAUCOUP DE <span class=a>FLAMME.</span>",
-   "texte": "Avec eux, l'amour ne s'ennuie pas."
+   "texte": "Avec eux, l'amour ne s'ennuie pas.",
+   "photo": "element-feu/6"
   },
   {
    "type": "cta"

@@ -13,35 +13,41 @@
    "type": "point",
    "n": "01",
    "titre": "Tu peux être toi-même",
-   "texte": "Pas de rôle à jouer,<br>pas de masque à porter."
+   "texte": "Pas de rôle à jouer,<br>pas de masque à porter.",
+   "photo": "couple-canape/3"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Vous parlez des problèmes",
-   "texte": "Calmement. Sans vous détruire."
+   "texte": "Calmement. Sans vous détruire.",
+   "photo": "couple-cafe/4"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Tu te sens en sécurité",
-   "texte": "Pas de peur, pas de jeux."
+   "texte": "Pas de peur, pas de jeux.",
+   "photo": "calin/4"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Chacun garde sa vie",
-   "texte": "Tes amis, tes projets, ton espace."
+   "texte": "Tes amis, tes projets, ton espace.",
+   "photo": "amis-groupe/4"
   },
   {
    "type": "point",
    "n": "05",
    "titre": "Vous riez ensemble",
-   "texte": "Souvent. Même des petites choses."
+   "texte": "Souvent. Même des petites choses.",
+   "photo": "couple-cafe/5"
   },
   {
    "type": "resume",
-   "html": "L'AMOUR NE DEVRAIT PAS <span class=a>FAIRE PEUR.</span>"
+   "html": "L'AMOUR NE DEVRAIT PAS <span class=a>FAIRE PEUR.</span>",
+   "photo": "calin/2"
   },
   {
    "type": "cta"

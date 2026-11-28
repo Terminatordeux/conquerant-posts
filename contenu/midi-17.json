@@ -7,30 +7,34 @@
   {
    "type": "accroche",
    "html": "LES 3 SIGNES D'<span class=a>EAU</span> EN AMOUR",
-   "photo": "ciel-etoile/2"
+   "photo": "element-eau/1"
   },
   {
    "type": "point",
    "n": "01",
    "titre": "Cancer",
-   "texte": "On le dit protecteur et tendre.<br>Il aime en prenant soin."
+   "texte": "On le dit protecteur et tendre.<br>Il aime en prenant soin.",
+   "photo": "constellations/cancer"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Scorpion",
-   "texte": "On le dit intense et fidèle.<br>Il aime tout ou rien."
+   "texte": "On le dit intense et fidèle.<br>Il aime tout ou rien.",
+   "photo": "constellations/scorpion"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Poissons",
-   "texte": "On le dit rêveur et sensible.<br>Il aime avec le cœur ouvert."
+   "texte": "On le dit rêveur et sensible.<br>Il aime avec le cœur ouvert.",
+   "photo": "constellations/poissons"
   },
   {
    "type": "resume",
    "html": "BEAUCOUP DE <span class=a>PROFONDEUR.</span>",
-   "texte": "Avec eux, on se sent compris."
+   "texte": "Avec eux, on se sent compris.",
+   "photo": "element-eau/3"
   },
   {
    "type": "cta"

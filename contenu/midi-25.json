@@ -13,35 +13,41 @@
    "type": "point",
    "n": "01",
    "titre": "Ils se parlent vraiment",
-   "texte": "Pas seulement de la logistique."
+   "texte": "Pas seulement de la logistique.",
+   "photo": "couple-cafe/4"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Ils se disputent bien",
-   "texte": "Sur le problème,<br>jamais contre la personne."
+   "texte": "Sur le problème,<br>jamais contre la personne.",
+   "photo": "couple-ville/3"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Ils gardent du temps à deux",
-   "texte": "Même quand la vie est pleine."
+   "texte": "Même quand la vie est pleine.",
+   "photo": "couple-voyage/5"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Ils rient ensemble",
-   "texte": "L'humour, ciment de l'amour."
+   "texte": "L'humour, ciment de l'amour.",
+   "photo": "couple-rire/1"
   },
   {
    "type": "point",
    "n": "05",
    "titre": "Ils se soutiennent",
-   "texte": "Les projets de l'un<br>deviennent la fierté de l'autre."
+   "texte": "Les projets de l'un<br>deviennent la fierté de l'autre.",
+   "photo": "couple-voyage/3"
   },
   {
    "type": "resume",
-   "html": "UN COUPLE, ÇA <span class=a>S'ENTRETIENT.</span>"
+   "html": "UN COUPLE, ÇA <span class=a>S'ENTRETIENT.</span>",
+   "photo": "couple-danse/6"
   },
   {
    "type": "cta"

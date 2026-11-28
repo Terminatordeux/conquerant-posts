@@ -7,30 +7,34 @@
   {
    "type": "accroche",
    "html": "LES 3 SIGNES DE <span class=a>TERRE</span> EN AMOUR",
-   "photo": "cristaux/3"
+   "photo": "element-terre/2"
   },
   {
    "type": "point",
    "n": "01",
    "titre": "Taureau",
-   "texte": "On le dit fidèle et sensuel.<br>Il aime le confort à deux."
+   "texte": "On le dit fidèle et sensuel.<br>Il aime le confort à deux.",
+   "photo": "constellations/taureau"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Vierge",
-   "texte": "On le dit attentionné et précis.<br>Il aime par les actes."
+   "texte": "On le dit attentionné et précis.<br>Il aime par les actes.",
+   "photo": "constellations/vierge"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Capricorne",
-   "texte": "On le dit sérieux et loyal.<br>Il construit pour durer."
+   "texte": "On le dit sérieux et loyal.<br>Il construit pour durer.",
+   "photo": "constellations/capricorne"
   },
   {
    "type": "resume",
    "html": "BEAUCOUP DE <span class=a>STABILITÉ.</span>",
-   "texte": "Avec eux, on sait où on va."
+   "texte": "Avec eux, on sait où on va.",
+   "photo": "ciel-etoile/6"
   },
   {
    "type": "cta"

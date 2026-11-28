@@ -13,35 +13,41 @@
    "type": "point",
    "n": "01",
    "titre": "« Je suis fier(e) de toi. »",
-   "texte": "Ça vaut tous les cadeaux."
+   "texte": "Ça vaut tous les cadeaux.",
+   "photo": "couple-voyage/2"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "« Comment tu te sens ? »",
-   "texte": "Et attendre vraiment la réponse."
+   "texte": "Et attendre vraiment la réponse.",
+   "photo": "couple-canape/3"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "« Merci d'être là. »",
-   "texte": "Simple. Puissant."
+   "texte": "Simple. Puissant.",
+   "photo": "calin/2"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "« Tu avais raison. »",
-   "texte": "Ça désamorce bien des disputes."
+   "texte": "Ça désamorce bien des disputes.",
+   "photo": "couple-cafe/3"
   },
   {
    "type": "point",
    "n": "05",
    "titre": "« Je t'aime comme tu es. »",
-   "texte": "Sans conditions."
+   "texte": "Sans conditions.",
+   "photo": "calin/4"
   },
   {
    "type": "resume",
-   "html": "LES MOTS <span class=a>NOURRISSENT</span> L'AMOUR."
+   "html": "LES MOTS <span class=a>NOURRISSENT</span> L'AMOUR.",
+   "photo": "couple-soleil/4"
   },
   {
    "type": "cta"

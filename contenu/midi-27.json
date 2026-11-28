@@ -13,29 +13,34 @@
    "type": "point",
    "n": "01",
    "titre": "Ai-je été moi-même ?",
-   "texte": "Ou une version arrangée ?"
+   "texte": "Ou une version arrangée ?",
+   "photo": "femme-sourire/4"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Voulons-nous la même vie ?",
-   "texte": "Enfants, ville, rythme, projets."
+   "texte": "Enfants, ville, rythme, projets.",
+   "photo": "couple-voyage/2"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Comment on gère un conflit ?",
-   "texte": "C'est là qu'on voit tout."
+   "texte": "C'est là qu'on voit tout.",
+   "photo": "couple-ville/6"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Suis-je en paix avec lui ou elle ?",
-   "texte": "L'amour, ça calme. Ça n'angoisse pas."
+   "texte": "L'amour, ça calme. Ça n'angoisse pas.",
+   "photo": "calin/6"
   },
   {
    "type": "resume",
-   "html": "S'ENGAGER, C'EST <span class=a>CHOISIR LUCIDEMENT.</span>"
+   "html": "S'ENGAGER, C'EST <span class=a>CHOISIR LUCIDEMENT.</span>",
+   "photo": "bague/4"
   },
   {
    "type": "cta"

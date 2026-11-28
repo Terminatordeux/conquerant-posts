@@ -13,35 +13,41 @@
    "type": "point",
    "n": "01",
    "titre": "Un message dans la journée",
-   "texte": "« Je pense à toi. »<br>Dix secondes, effet garanti."
+   "texte": "« Je pense à toi. »<br>Dix secondes, effet garanti.",
+   "photo": "telephone-message/3"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Écouter sans téléphone",
-   "texte": "Vraiment écouter.<br>Les yeux dans les yeux."
+   "texte": "Vraiment écouter.<br>Les yeux dans les yeux.",
+   "photo": "couple-cafe/4"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Dire merci",
-   "texte": "Pour les petites choses aussi."
+   "texte": "Pour les petites choses aussi.",
+   "photo": "cafe-tasses/4"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Un câlin sans raison",
-   "texte": "Pas besoin d'occasion."
+   "texte": "Pas besoin d'occasion.",
+   "photo": "calin/4"
   },
   {
    "type": "point",
    "n": "05",
    "titre": "Se souvenir des détails",
-   "texte": "Son café, ses peurs,<br>le nom de son collègue."
+   "texte": "Son café, ses peurs,<br>le nom de son collègue.",
+   "photo": "cafe-tasses/2"
   },
   {
    "type": "resume",
-   "html": "L'AMOUR EST DANS LES <span class=a>DÉTAILS.</span>"
+   "html": "L'AMOUR EST DANS LES <span class=a>DÉTAILS.</span>",
+   "photo": "couple-canape/2"
   },
   {
    "type": "cta"

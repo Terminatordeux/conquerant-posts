@@ -13,35 +13,41 @@
    "type": "point",
    "n": "01",
    "titre": "Marché de Noël",
-   "texte": "Vin chaud, lumières, mains froides."
+   "texte": "Vin chaud, lumières, mains froides.",
+   "photo": "marche-noel/1"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Soirée cuisine",
-   "texte": "Une recette jamais testée, à deux."
+   "texte": "Une recette jamais testée, à deux.",
+   "photo": "cuisine-deux/1"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Balade de nuit",
-   "texte": "Les rues illuminées, sans but."
+   "texte": "Les rues illuminées, sans but.",
+   "photo": "ville-nuit/3"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Soirée sans écran",
-   "texte": "Jeu de société, bougies, discussions."
+   "texte": "Jeu de société, bougies, discussions.",
+   "photo": "amis-groupe/4"
   },
   {
    "type": "point",
    "n": "05",
    "titre": "Lettre à l'autre",
-   "texte": "Écrire ce qu'on n'ose pas dire."
+   "texte": "Écrire ce qu'on n'ose pas dire.",
+   "photo": "ecriture-main/1"
   },
   {
    "type": "resume",
-   "html": "L'HIVER, C'EST LA SAISON <span class=a>DES DEUX.</span>"
+   "html": "L'HIVER, C'EST LA SAISON <span class=a>DES DEUX.</span>",
+   "photo": "couple-hiver/2"
   },
   {
    "type": "cta"

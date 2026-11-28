@@ -13,35 +13,41 @@
    "type": "point",
    "n": "01",
    "titre": "Jouer un rôle",
-   "texte": "On finit toujours par être démasqué."
+   "texte": "On finit toujours par être démasqué.",
+   "photo": "femme-elegante/1"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Parler que de soi",
-   "texte": "Le monologue n'a jamais séduit."
+   "texte": "Le monologue n'a jamais séduit.",
+   "photo": "homme-elegant/3"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Être sur son téléphone",
-   "texte": "Le message est clair :<br>tu n'es pas là."
+   "texte": "Le message est clair :<br>tu n'es pas là.",
+   "photo": "telephone-message/6"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Se plaindre de son ex",
-   "texte": "Le passé n'a rien à faire<br>au premier rendez-vous."
+   "texte": "Le passé n'a rien à faire<br>au premier rendez-vous.",
+   "photo": "couple-ville/4"
   },
   {
    "type": "point",
    "n": "05",
    "titre": "Vouloir aller trop vite",
-   "texte": "Laisse le temps faire son œuvre."
+   "texte": "Laisse le temps faire son œuvre.",
+   "photo": "couple-mains/5"
   },
   {
    "type": "resume",
-   "html": "SOIS PRÉSENT. <span class=a>SOIS TOI.</span>"
+   "html": "SOIS PRÉSENT. <span class=a>SOIS TOI.</span>",
+   "photo": "femme-sourire/6"
   },
   {
    "type": "cta"

@@ -13,30 +13,35 @@
    "type": "point",
    "n": "01",
    "titre": "Quartz rose",
-   "texte": "La pierre de l'amour<br>et de la douceur envers soi."
+   "texte": "La pierre de l'amour<br>et de la douceur envers soi.",
+   "photo": "pierre-quartz-rose/2"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Rhodonite",
-   "texte": "Associée au pardon<br>et à la réconciliation."
+   "texte": "Associée au pardon<br>et à la réconciliation.",
+   "photo": "pierre-rhodonite/2"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Pierre de lune",
-   "texte": "Symbole de tendresse<br>et d'intuition."
+   "texte": "Symbole de tendresse<br>et d'intuition.",
+   "photo": "pierre-lune/1"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Grenat",
-   "texte": "Associé à la passion<br>et à l'engagement."
+   "texte": "Associé à la passion<br>et à l'engagement.",
+   "photo": "pierre-grenat/3"
   },
   {
    "type": "resume",
    "html": "UN SYMBOLE, <span class=a>UNE INTENTION.</span>",
-   "texte": "La pierre ne fait pas le travail.<br>Elle te rappelle ce que tu veux."
+   "texte": "La pierre ne fait pas le travail.<br>Elle te rappelle ce que tu veux.",
+   "photo": "cristaux/3"
   },
   {
    "type": "cta"

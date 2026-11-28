@@ -13,30 +13,35 @@
    "type": "point",
    "n": "01",
    "titre": "Feu",
-   "texte": "Bélier, Lion, Sagittaire.<br>On dit qu'ils veulent de la passion."
+   "texte": "Bélier, Lion, Sagittaire.<br>On dit qu'ils veulent de la passion.",
+   "photo": "element-feu/2"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Terre",
-   "texte": "Taureau, Vierge, Capricorne.<br>On dit qu'ils veulent de la stabilité."
+   "texte": "Taureau, Vierge, Capricorne.<br>On dit qu'ils veulent de la stabilité.",
+   "photo": "element-terre/2"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Air",
-   "texte": "Gémeaux, Balance, Verseau.<br>On dit qu'ils veulent de la complicité."
+   "texte": "Gémeaux, Balance, Verseau.<br>On dit qu'ils veulent de la complicité.",
+   "photo": "element-air/4"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Eau",
-   "texte": "Cancer, Scorpion, Poissons.<br>On dit qu'ils veulent de la profondeur."
+   "texte": "Cancer, Scorpion, Poissons.<br>On dit qu'ils veulent de la profondeur.",
+   "photo": "element-eau/4"
   },
   {
    "type": "resume",
    "html": "ET TOI, TU TE <span class=a>RECONNAIS ?</span>",
-   "texte": "Ton signe ne décide pas pour toi.<br>Mais il peut te faire réfléchir."
+   "texte": "Ton signe ne décide pas pour toi.<br>Mais il peut te faire réfléchir.",
+   "photo": "ciel-etoile/5"
   },
   {
    "type": "cta"

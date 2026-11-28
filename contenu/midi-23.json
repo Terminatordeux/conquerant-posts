@@ -7,30 +7,34 @@
   {
    "type": "accroche",
    "html": "LES 3 SIGNES D'<span class=a>AIR</span> EN AMOUR",
-   "photo": "ciel-etoile/3"
+   "photo": "element-air/4"
   },
   {
    "type": "point",
    "n": "01",
    "titre": "Gémeaux",
-   "texte": "On le dit drôle et curieux.<br>Il aime par la conversation."
+   "texte": "On le dit drôle et curieux.<br>Il aime par la conversation.",
+   "photo": "constellations/gemeaux"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Balance",
-   "texte": "On le dit charmant et juste.<br>Il cherche l'harmonie."
+   "texte": "On le dit charmant et juste.<br>Il cherche l'harmonie.",
+   "photo": "constellations/balance"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Verseau",
-   "texte": "On le dit libre et original.<br>Il aime en ami d'abord."
+   "texte": "On le dit libre et original.<br>Il aime en ami d'abord.",
+   "photo": "constellations/verseau"
   },
   {
    "type": "resume",
    "html": "BEAUCOUP DE <span class=a>COMPLICITÉ.</span>",
-   "texte": "Avec eux, on ne s'ennuie jamais."
+   "texte": "Avec eux, on ne s'ennuie jamais.",
+   "photo": "element-air/6"
   },
   {
    "type": "cta"

@@ -13,36 +13,42 @@
    "type": "point",
    "n": "01",
    "titre": "Faire le café de l'autre",
-   "texte": "Sans qu'on te le demande."
+   "texte": "Sans qu'on te le demande.",
+   "photo": "cafe-tasses/4"
   },
   {
    "type": "point",
    "n": "02",
    "titre": "Écouter jusqu'au bout",
-   "texte": "Même la troisième fois."
+   "texte": "Même la troisième fois.",
+   "photo": "couple-canape/3"
   },
   {
    "type": "point",
    "n": "03",
    "titre": "Envoyer « bien arrivé(e) ? »",
-   "texte": "Le souci de l'autre, en 3 mots."
+   "texte": "Le souci de l'autre, en 3 mots.",
+   "photo": "telephone-message/2"
   },
   {
    "type": "point",
    "n": "04",
    "titre": "Garder la dernière part",
-   "texte": "Le vrai test de l'amour."
+   "texte": "Le vrai test de l'amour.",
+   "photo": "gateau-part/5"
   },
   {
    "type": "point",
    "n": "05",
    "titre": "Être fier(e) en public",
-   "texte": "Parler de l'autre avec les yeux qui brillent."
+   "texte": "Parler de l'autre avec les yeux qui brillent.",
+   "photo": "couple-ville/2"
   },
   {
    "type": "resume",
    "html": "JOYEUX <span class=a>NOËL.</span>",
-   "texte": "Aime fort, aime souvent."
+   "texte": "Aime fort, aime souvent.",
+   "photo": "lumieres-noel/1"
   },
   {
    "type": "cta"
