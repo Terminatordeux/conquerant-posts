@@ -2,8 +2,14 @@ name: Publier le post du créneau (7 h et 18 h 15)
 
 on:
   schedule:
-    - cron: "0 6 * * *"     # 7 h à Paris en hiver : publie posts/matin-NN
-    - cron: "15 17 * * *"   # 18 h 15 à Paris en hiver : publie posts/post-NN (GitHub peut décaler de quelques minutes)
+    # GitHub peut retarder ou sauter un déclenchement planifié : chaque créneau a 3 essais,
+    # le script ne republie jamais un dossier qui a déjà son publie.txt.
+    - cron: "58 5 * * *"    # ~7 h Paris (hiver) : posts/matin-NN
+    - cron: "17 6 * * *"
+    - cron: "41 6 * * *"
+    - cron: "13 17 * * *"   # ~18 h 15 Paris (hiver) : posts/post-NN
+    - cron: "33 17 * * *"
+    - cron: "52 17 * * *"
   workflow_dispatch:
     inputs:
       post_num:
