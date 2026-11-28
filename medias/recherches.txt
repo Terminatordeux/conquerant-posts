@@ -97,3 +97,20 @@ amis-groupe | friends group | stocksnap
 couple-voyage | couple travel | stocksnap
 calin | couple hug | stocksnap
 bague | engagement ring
+# Posts de 20 h (fête, sorties, célibataires, fun) : personnes non suggestives
+fete-amis | friends party | stocksnap
+danse-amis | friends dancing | stocksnap
+concert-foule | concert crowd
+trinquer | friends toast drinks | stocksnap
+diner-amis | friends dinner | stocksnap
+rooftop | rooftop city night | stocksnap
+festival | festival lights
+karaoke | singing microphone | stocksnap
+patinoire | ice skating
+road-trip | friends road trip | stocksnap
+sortie-ville | friends walking city night | stocksnap
+femme-fete | woman party smiling | stocksnap
+homme-fete | man party smiling | stocksnap
+nouvel-an | new year celebration
+confettis | confetti celebration
+voyage-solo | solo travel backpack | stocksnap
