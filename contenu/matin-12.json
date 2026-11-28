@@ -1,0 +1,52 @@
+{
+ "date": "mardi 8 décembre 2026, 7 h",
+ "format": "Liste",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 PROMPTS POUR BIEN <span class=a>DÉMARRER</span> TA JOURNÉE",
+   "photo": "carnet-cafe/3"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Ta priorité",
+   "texte": "« Voici mes tâches.<br>Laquelle compte le plus aujourd'hui ? »"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Ton énergie",
+   "texte": "« Propose-moi une routine<br>de 10 minutes pour me réveiller. »"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Ton petit-déjeuner",
+   "texte": "« Une idée rapide et saine<br>avec ce que j'ai dans le frigo. »"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Tes messages",
+   "texte": "« Aide-moi à répondre<br>à ce mail en 3 phrases. »"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Ton bilan du soir",
+   "texte": "« Aide-moi à faire le point<br>sur ma journée. »"
+  },
+  {
+   "type": "resume",
+   "html": "UN BON DÉPART, C'EST DÉJÀ <span class=a>LA MOITIÉ DU CHEMIN.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "5 prompts à copier pour bien démarrer ta journée.\n\nUne IA comme Claude peut t'aider à y voir clair dès le réveil : priorités, énergie, messages. Copie ces prompts et adapte-les à ta vie.\n\nLequel tu testes demain matin ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post pour demain matin.\n📤 Envoie-le à quelqu'un qui court toute la journée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#prompts #claudeai #routinematinale #productivite #intelligenceartificielle"
+}

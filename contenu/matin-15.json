@@ -1,0 +1,52 @@
+{
+ "date": "vendredi 11 décembre 2026, 7 h",
+ "format": "Liste",
+ "angle": "Se relever",
+ "mot_cle": "DÉCLIC",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 SIGNES QUE TU ES EN TRAIN DE <span class=a>GRANDIR</span>",
+   "photo": "foret-brume/4"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Tu réagis moins vite",
+   "texte": "Tu prends le temps<br>avant de répondre."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Tu dis non plus souvent",
+   "texte": "Tes priorités passent<br>avant l'avis des autres."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Tu acceptes tes erreurs",
+   "texte": "Elles ne te définissent plus."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Tu te compares moins",
+   "texte": "Ton chemin te suffit."
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Tu es plus calme",
+   "texte": "Les petites choses<br>te touchent moins."
+  },
+  {
+   "type": "resume",
+   "html": "TU AVANCES, <span class=a>MÊME SI TU NE LE VOIS PAS.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Tu grandis peut-être plus que tu ne le penses.\n\nLa croissance personnelle est silencieuse. Elle ne se voit pas d'un jour à l'autre, mais dans ta façon de réagir, de choisir, de te parler.\n\nCombien de ces signes te correspondent ? 👇\n\nÉcris DÉCLIC si tu en avais besoin aujourd'hui.\n\n📌 Enregistre ce post pour mesurer tes progrès.\n📤 Envoie-le à quelqu'un qui a beaucoup changé cette année.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#developpementpersonnel #grandir #confianceensoi #mindset #motivation"
+}

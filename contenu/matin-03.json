@@ -1,0 +1,52 @@
+{
+ "date": "dimanche 29 novembre 2026, 7 h",
+ "format": "Liste",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 FAÇONS D'APPRENDRE <span class=a>N'IMPORTE QUOI</span> AVEC L'IA",
+   "photo": "fenetre-lumiere/4"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Demande un plan",
+   "texte": "« Fais-moi un plan pour apprendre<br>ce sujet en 30 jours. »"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Fais-toi tout expliquer simplement",
+   "texte": "« Explique-moi comme<br>si j'avais 12 ans. »"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Demande des exemples",
+   "texte": "Un exemple concret vaut<br>dix définitions."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Fais-toi interroger",
+   "texte": "« Pose-moi 5 questions<br>pour vérifier que j'ai compris. »"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Fais corriger tes erreurs",
+   "texte": "Montre ton travail.<br>Demande ce qui ne va pas."
+  },
+  {
+   "type": "resume",
+   "html": "APPRENDRE N'A JAMAIS ÉTÉ AUSSI <span class=a>ACCESSIBLE.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Tu peux apprendre presque n'importe quoi avec une IA. Voici comment.\n\nUne langue, le code, la finance, la cuisine : une IA comme Claude peut devenir un prof patient, disponible à toute heure. Encore faut-il bien lui parler.\n\nQu'est-ce que tu aimerais apprendre cette année ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post pour ton prochain apprentissage.\n📤 Envoie-le à quelqu'un qui veut apprendre une nouvelle compétence.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#intelligenceartificielle #apprendre #autoformation #claudeai #developpementpersonnel"
+}

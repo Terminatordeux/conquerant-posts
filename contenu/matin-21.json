@@ -1,0 +1,52 @@
+{
+ "date": "jeudi 17 décembre 2026, 7 h",
+ "format": "Liste",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 ERREURS QUE TOUT LE MONDE FAIT AVEC L'<span class=a>IA</span>",
+   "photo": "clavier/2"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Être trop vague",
+   "texte": "Donne du contexte<br>et un objectif précis."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Tout croire",
+   "texte": "Vérifie toujours<br>les faits importants."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "S'arrêter à la 1re réponse",
+   "texte": "Demande d'améliorer,<br>de raccourcir, de reformuler."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Partager des données sensibles",
+   "texte": "Pas de mots de passe<br>ni d'informations privées."
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Ne pas relire",
+   "texte": "Le résultat final<br>reste ta responsabilité."
+  },
+  {
+   "type": "resume",
+   "html": "BIEN UTILISÉE, L'IA EST UN <span class=a>SUPER-POUVOIR.</span>"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Tu fais sûrement l'une de ces 5 erreurs avec l'IA.\n\nL'IA est puissante, mais elle a ses pièges. Évite ces erreurs et tes résultats seront bien meilleurs.\n\nLaquelle tu faisais sans le savoir ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post.\n📤 Envoie-le à quelqu'un qui vient de découvrir l'IA.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#intelligenceartificielle #astuces #ia #claudeai #erreurs"
+}

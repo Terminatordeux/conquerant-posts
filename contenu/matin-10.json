@@ -1,0 +1,24 @@
+{
+ "date": "dimanche 6 décembre 2026, 7 h",
+ "format": "Citation",
+ "angle": "IA",
+ "mot_cle": "IA",
+ "slides": [
+  {
+   "type": "citation",
+   "html": "L'IA répond à tes questions.<br>À toi de poser <span class=a>les bonnes.</span>",
+   "photo": "ecran-code/1"
+  },
+  {
+   "type": "resume",
+   "html": "LA BONNE QUESTION VAUT <span class=a>MILLE RÉPONSES.</span>",
+   "texte": "Sois précis : contexte,<br>objectif, format.",
+   "photo": "phare/1"
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "L'IA répond à tes questions. À toi de poser les bonnes.\n\nUne question vague donne une réponse vague. Donne du contexte, ton objectif et le format attendu : la différence est énorme.\n\nQuelle est la meilleure question que tu as posée à une IA ? 👇\n\nÉcris IA si tu veux la suite.\n\n📌 Enregistre ce post.\n📤 Envoie-le à quelqu'un qui trouve l'IA décevante.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#intelligenceartificielle #prompts #claudeai #astuces #productivite"
+}

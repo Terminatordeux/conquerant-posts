@@ -79,6 +79,21 @@ async function generer(page, num) {
     if (deborde) throw new Error(`${nom} slide ${i + 1} : le texte déborde, raccourcis-le`);
     await page.screenshot({ path: path.join(dossier, `${prefixe}-slide${i + 1}.png`) });
   }
+  // Visuel story 1080x1920 (story.png) : le 1er visuel du carrousel au centre, sur un fond flouté.
+  const s1 = fs.readFileSync(path.join(dossier, `${prefixe}-slide1.png`)).toString('base64');
+  await page.setViewportSize({ width: 1080, height: 1920 });
+  await page.setContent(`<html><head><style>@font-face{font-family:M;src:url(data:font/woff2;base64,${POLICE}) format('woff2');font-weight:100 900}
+*{margin:0}body{width:1080px;height:1920px;background:#0B0B0B;overflow:hidden;position:relative;font-family:M}
+.fond{position:absolute;inset:-60px;background:url(data:image/png;base64,${s1}) center/cover;filter:blur(40px) brightness(.45)}
+.carte{position:absolute;left:90px;top:330px;width:900px;height:1125px;border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.6);background:url(data:image/png;base64,${s1}) center/cover}
+.haut{position:absolute;top:210px;left:0;right:0;text-align:center;color:#E8A33D;font-weight:800;font-size:44px;letter-spacing:4px}
+.bas{position:absolute;top:1520px;left:0;right:0;text-align:center;color:#F5F5F0;font-weight:600;font-size:40px;line-height:1.5}
+.bas span{color:#E8A33D}</style></head><body><div class=fond></div><div class=haut>NOUVEAU POST</div><div class=carte></div>
+<div class=bas>Va lire la suite sur le profil<br><span>${HANDLE}</span></div></body></html>`);
+  await page.evaluate(() => document.fonts.ready);
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: path.join(dossier, 'story.png') });
+  await page.setViewportSize({ width: 1080, height: 1350 });
   const md = `# ${estNum ? 'Post ' + num : nom} — ${c.date}\n\nFormat : ${c.format} (${total} visuels). Angle : ${c.angle}. Mot-clé : ${c.mot_cle}.\n\n## Légende\n\n${c.legende.trim()}\n\n.\n.\n${c.hashtags.trim()}\n`;
   fs.writeFileSync(path.join(dossier, 'legende-et-hashtags.md'), md);
   console.log(`${nom} : ${total} slides générées`);
