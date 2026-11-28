@@ -10,10 +10,9 @@ Ce soir, les cadeaux seront sous le sapin. Mais ce dont les gens qu'on aime se s
 
 Avec qui tu passes le réveillon ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à la personne avec qui tu passes ce réveillon.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

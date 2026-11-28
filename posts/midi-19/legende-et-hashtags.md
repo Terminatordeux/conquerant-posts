@@ -10,10 +10,9 @@ Pas besoin d'un gros budget pour créer un beau souvenir à deux. Il suffit d'un
 
 Laquelle vous faites ce week-end ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à la personne avec qui tu veux faire la n°1.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

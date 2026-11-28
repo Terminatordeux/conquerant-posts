@@ -10,10 +10,9 @@ Le secret de la séduction n'est pas de briller, c'est de s'intéresser. Une per
 
 C'est quoi la meilleure question qu'on t'ait posée en rendez-vous ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à quelqu'un qui a un rendez-vous bientôt.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

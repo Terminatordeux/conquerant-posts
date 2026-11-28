@@ -14,7 +14,11 @@ const CTA = {
   GO: "COMMENTE <span class=a>GO</span><br>SI TU COMMENCES<br>AUJOURD'HUI.",
   IA: "COMMENTE <span class=a>IA</span><br>SI TU VEUX<br>LA SUITE.",
   'DÉCLIC': "COMMENTE <span class=a>DÉCLIC</span><br>SI TU EN AVAIS<br>BESOIN AUJOURD'HUI.",
-  AMOUR: "COMMENTE <span class=a>AMOUR</span><br>ET IDENTIFIE<br>TA PERSONNE.",
+  AMOUR: "ENVOIE-LE À<br><span class=a>LA PERSONNE</span><br>À QUI TU PENSES.",
+};
+
+const SOUS = {
+  AMOUR: "Écris <span class=a>AMOUR</span> si tu y crois encore.<br>Enregistre-le pour le relire.",
 };
 
 const CSS = `@font-face{font-family:M;src:url(data:font/woff2;base64,${POLICE}) format('woff2');font-weight:100 900}
@@ -49,7 +53,7 @@ function corps(s0, motCle) {
     case 'recit': return `<div class=wrap><div class=recit>${s.html}</div></div>`;
     case 'resume': return `<div class=wrap><div class=big>${s.html}</div>${s.texte ? `<div class=d>${s.texte}</div>` : ''}</div>`;
     case 'citation': return `<div class=wrap><div class=citation>${s.html}</div><div class=sign>— ${HANDLE}</div></div>`;
-    case 'cta': return `<div class=wrap><div class=big>${s.html || CTA[motCle]}</div><div class=d>Enregistre ce post pour le relire.<br>Partage à quelqu'un qui en a besoin.<br>Abonne-toi : <span class=a>${HANDLE}</span></div></div>`;
+    case 'cta': return `<div class=wrap><div class=big>${s.html || CTA[motCle]}</div><div class=d>${SOUS[motCle] || "Enregistre ce post pour le relire.<br>Partage à quelqu'un qui en a besoin."}<br>Abonne-toi : <span class=a>${HANDLE}</span></div></div>`;
     default: throw new Error('type de slide inconnu : ' + s.type);
   }
 }

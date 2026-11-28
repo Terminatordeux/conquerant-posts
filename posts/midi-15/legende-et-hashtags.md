@@ -10,10 +10,9 @@ On pense que l'autre sait. Mais entendre les mots, ça change tout. Ces 5 phrase
 
 Laquelle tu vas dire ce soir ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à ta personne, avec la phrase de ton choix.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

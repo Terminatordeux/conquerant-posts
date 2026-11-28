@@ -10,10 +10,9 @@ Le coup de foudre, c'est un début. Ce qui fait une histoire, c'est la décision
 
 Depuis combien de temps tu choisis ta personne ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à la personne que tu choisis chaque jour.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

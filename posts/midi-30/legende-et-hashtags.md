@@ -10,10 +10,9 @@ Si une relation te fait douter de toi chaque jour, ce n'est pas de la passion, c
 
 Pour 2027, tu souhaites quoi en amour ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à quelqu'un qui mérite un amour apaisant.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

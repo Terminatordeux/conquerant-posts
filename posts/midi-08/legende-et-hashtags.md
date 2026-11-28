@@ -10,10 +10,9 @@ Tu n'es pas une moitié qui attend l'autre. Une belle relation, c'est deux perso
 
 Qu'est-ce que ta personne t'a fait apprendre sur toi ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à la personne qui te fait grandir.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

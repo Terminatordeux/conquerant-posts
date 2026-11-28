@@ -10,10 +10,9 @@ Tant que tu cherches chez l'autre la valeur que tu ne te donnes pas, tu acceptes
 
 Qu'est-ce que tu aimes chez toi ? Dis-le, sans fausse modestie 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à quelqu'un qui doit se rappeler sa valeur.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

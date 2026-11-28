@@ -10,10 +10,9 @@ Ce ne sont pas les grands gestes une fois par an qui font tenir un couple. Ce so
 
 Laquelle tu vas faire aujourd'hui ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à ta personne (et fais-en une aujourd'hui).
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .

@@ -10,10 +10,9 @@ L'amour, c'est du cœur, mais aussi un peu de lucidité. Ces 4 questions éviten
 
 Quelle question tu ajouterais ? 👇
 
-Écris AMOUR en commentaire et identifie la personne à qui tu penses.
-
-📌 Enregistre ce post pour le relire.
-📤 Envoie-le à quelqu'un qui pense à s'engager.
+💌 Envoie ce post à la personne à qui tu as pensé en le lisant.
+💬 Écris AMOUR si tu y crois encore.
+📌 Enregistre-le pour le relire.
 ➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset
 
 .
