@@ -114,3 +114,20 @@ homme-fete | man party smiling | stocksnap
 nouvel-an | new year celebration
 confettis | confetti celebration
 voyage-solo | solo travel backpack | stocksnap
+soiree-danse | dance party | stocksnap
+amis-rire | friends laughing | stocksnap
+celebration | celebration | stocksnap
+vie-nocturne | nightlife | stocksnap
+bar-amis | bar | stocksnap
+piste-danse | dance floor lights
+champagne | champagne glasses
+fete-noel | christmas party
+bowling | bowling
+cinema | cinema
+plage-amis | friends beach | stocksnap
+voyage-route | road trip | stocksnap
+homme-sourire | man smiling | stocksnap
+femme-ville | woman city | stocksnap
+homme-ville | man city | stocksnap
+musique-live | live music | stocksnap
+lumieres-guirlande | string lights | stocksnap
