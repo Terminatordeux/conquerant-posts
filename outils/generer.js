@@ -15,10 +15,12 @@ const CTA = {
   IA: "COMMENTE <span class=a>IA</span><br>SI TU VEUX<br>LA SUITE.",
   'DÉCLIC': "COMMENTE <span class=a>DÉCLIC</span><br>SI TU EN AVAIS<br>BESOIN AUJOURD'HUI.",
   AMOUR: "ENVOIE-LE À<br><span class=a>LA PERSONNE</span><br>À QUI TU PENSES.",
+  FUN: "ENVOIE-LE À<br><span class=a>TA TEAM</span><br>DE SORTIE.",
 };
 
 const SOUS = {
   AMOUR: "Écris <span class=a>AMOUR</span> si tu y crois encore.<br>Enregistre-le pour le relire.",
+  FUN: "Écris <span class=a>FUN</span> si tu sors ce week-end.<br>Enregistre-le pour ta prochaine soirée.",
 };
 
 const CSS = `@font-face{font-family:M;src:url(data:font/woff2;base64,${POLICE}) format('woff2');font-weight:100 900}

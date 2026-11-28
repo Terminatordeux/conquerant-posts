@@ -1,0 +1,59 @@
+{
+ "date": "samedi 5 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Fun",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 RÈGLES POUR UNE <span class=a>SOIRÉE RÉUSSIE</span>",
+   "photo": "soiree-danse/5"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Arrive de bonne humeur",
+   "texte": "L'énergie, ça se partage.",
+   "photo": "amis-rire/5"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Range ton téléphone",
+   "texte": "Vis la soirée, ne la filme pas.",
+   "photo": "concert-foule/3"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Parle à quelqu'un de nouveau",
+   "texte": "Une personne, au moins.",
+   "photo": "diner-amis/2"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Danse, même mal",
+   "texte": "Personne ne juge. Promis.",
+   "photo": "soiree-danse/1"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Rentre en sécurité",
+   "texte": "Une bonne soirée finit bien.",
+   "photo": "ville-nuit/2"
+  },
+  {
+   "type": "resume",
+   "html": "CE SOIR, <span class=a>PROFITE.</span>",
+   "photo": "celebration/1"
+  },
+  {
+   "type": "cta",
+   "photo": "lumieres-guirlande/2"
+  }
+ ],
+ "legende": "5 règles pour une soirée réussie. 🥳\n\nUne bonne soirée, ce n'est pas une question de lieu. C'est une question d'état d'esprit : présent, ouvert, et assez fou pour danser même quand on ne sait pas danser.\n\nQuelle règle tu ajouterais ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#soiree #samedisoir #fun #fete #amis"
+}

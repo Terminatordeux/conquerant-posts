@@ -1,0 +1,25 @@
+{
+ "date": "vendredi 4 décembre 2026, 20 h",
+ "format": "Citation",
+ "angle": "Séduction",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "citation",
+   "html": "Vendredi soir :<br>mets ta plus belle tenue<br>et <span class=a>ton plus beau sourire.</span>",
+   "photo": "femme-fete/5"
+  },
+  {
+   "type": "resume",
+   "html": "LE WEEK-END <span class=a>COMMENCE.</span>",
+   "texte": "Tu as mérité cette soirée.",
+   "photo": "homme-sourire/5"
+  },
+  {
+   "type": "cta",
+   "photo": "ville-nuit/3"
+  }
+ ],
+ "legende": "Vendredi soir : mets ta plus belle tenue et ton plus beau sourire. 😁\n\nLa semaine est finie. Ce soir, pas de stress, pas de mails. Juste toi, tes amis et l'envie de passer un bon moment. Le sourire, c'est ce qui se remarque en premier.\n\nTu sors ce soir ? Dis-nous où 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#vendredisoir #weekend #soiree #fun #sortie"
+}

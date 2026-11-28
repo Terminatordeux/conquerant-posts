@@ -1,0 +1,59 @@
+{
+ "date": "mercredi 9 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Fun",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 SIGNES QUE TU ES <span class=a>LA PERSONNE FUN</span> DU GROUPE",
+   "photo": "amis-rire/4"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Tu organises les sorties",
+   "texte": "Sans toi, personne ne bouge.",
+   "photo": "amis-groupe/4"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Tu lances la piste de danse",
+   "texte": "Le premier, toujours.",
+   "photo": "soiree-danse/5"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Tu as toujours une histoire",
+   "texte": "Et tout le monde l'écoute.",
+   "photo": "amis-rire/5"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Tu fais rire les gens",
+   "texte": "Même dans les pires moments.",
+   "photo": "amis-rire/6"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Tu inclus tout le monde",
+   "texte": "Personne ne reste dans son coin.",
+   "photo": "amis-groupe/2"
+  },
+  {
+   "type": "resume",
+   "html": "LE GROUPE A <span class=a>BESOIN DE TOI.</span>",
+   "photo": "fete-amis/6"
+  },
+  {
+   "type": "cta",
+   "photo": "confettis/6"
+  }
+ ],
+ "legende": "5 signes que tu es la personne fun du groupe. 😂\n\nChaque groupe a sa personne fun : celle qui organise, qui fait rire et qui lance la danse. Si tu te reconnais, merci pour ce que tu fais. Sinon, envoie ce post à la personne fun de ta team.\n\nC'est qui la personne fun de ton groupe ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#amis #fun #soiree #teamsortie #bonnehumeur"
+}

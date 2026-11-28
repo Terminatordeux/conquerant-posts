@@ -1,0 +1,52 @@
+{
+ "date": "vendredi 11 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Fun",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "4 IDÉES DE SOIRÉES DE DÉCEMBRE <span class=a>ENTRE AMIS</span>",
+   "photo": "lumieres-noel/1"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Le marché de Noël",
+   "texte": "Vin chaud et lumières.",
+   "photo": "marche-noel/1"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "La soirée pull moche",
+   "texte": "Le plus moche gagne.",
+   "photo": "amis-groupe/2"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Le dîner où chacun cuisine",
+   "texte": "Un plat chacun, zéro stress.",
+   "photo": "cuisine-deux/5"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "La soirée jeux",
+   "texte": "Rires et mauvaise foi garantis.",
+   "photo": "amis-groupe/4"
+  },
+  {
+   "type": "resume",
+   "html": "DÉCEMBRE, <span class=a>C'EST LA FÊTE.</span>",
+   "photo": "lumieres-noel/3"
+  },
+  {
+   "type": "cta",
+   "photo": "celebration/4"
+  }
+ ],
+ "legende": "4 idées de soirées de décembre entre amis. 🎄\n\nDécembre, c'est le mois parfait pour réunir ta team. Pas besoin de budget énorme : juste de bonnes idées et de bonnes personnes.\n\nLaquelle vous faites ce week-end ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#decembre #noel #amis #soiree #ideesortie"
+}

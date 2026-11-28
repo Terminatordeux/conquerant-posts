@@ -1,0 +1,53 @@
+{
+ "date": "dimanche 29 novembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Célibat",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "4 RAISONS D'<span class=a>ADORER</span> ÊTRE CÉLIBATAIRE",
+   "photo": "femme-ville/5"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Tu choisis tout",
+   "texte": "Tes sorties, tes horaires,<br>ton dernier morceau de pizza.",
+   "photo": "homme-ville/6"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Tu te découvres",
+   "texte": "Le meilleur moment<br>pour savoir qui tu es.",
+   "photo": "voyage-route/1"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Chaque soirée est possible",
+   "texte": "Une rencontre peut arriver<br>n'importe où.",
+   "photo": "lumieres-guirlande/1"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Tes amis passent d'abord",
+   "texte": "Et ils te le rendent bien.",
+   "photo": "amis-rire/2"
+  },
+  {
+   "type": "resume",
+   "html": "CÉLIBATAIRE <span class=a>ET HEUREUX.</span>",
+   "texte": "Ce n'est pas une salle d'attente.<br>C'est une saison à vivre.",
+   "photo": "femme-ville/2"
+  },
+  {
+   "type": "cta",
+   "photo": "homme-sourire/1"
+  }
+ ],
+ "legende": "4 raisons d'adorer être célibataire. 😎\n\nÊtre célibataire, ce n'est pas attendre quelqu'un. C'est une saison de liberté, de rencontres et de découverte de soi. Profite-en à fond.\n\nC'est quoi le meilleur côté du célibat pour toi ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#celibataire #celibat #liberte #fun #confianceensoi"
+}

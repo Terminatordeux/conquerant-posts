@@ -1,0 +1,52 @@
+{
+ "date": "mercredi 23 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Célibat",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "4 IDÉES POUR UN <span class=a>RÉVEILLON CÉLIBATAIRE</span> RÉUSSI",
+   "photo": "lumieres-noel/3"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Le réveillon entre célibataires",
+   "texte": "Tes amis seuls aussi ?<br>Réunis-les.",
+   "photo": "amis-groupe/2"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Le repas de tes rêves",
+   "texte": "Cuisine ce que tu aimes, toi.",
+   "photo": "diner-amis/2"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "La tenue de soirée",
+   "texte": "Même à la maison. Pour toi.",
+   "photo": "femme-ville/1"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "La lettre à toi-même",
+   "texte": "Ce dont tu es fier(e) cette année.",
+   "photo": "ecriture-main/1"
+  },
+  {
+   "type": "resume",
+   "html": "TON RÉVEILLON, <span class=a>TES RÈGLES.</span>",
+   "photo": "celebration/5"
+  },
+  {
+   "type": "cta",
+   "photo": "lumieres-guirlande/2"
+  }
+ ],
+ "legende": "4 idées pour un réveillon célibataire réussi. 🎉\n\nCélibataire à Noël ? C'est l'occasion de créer tes propres traditions. Entre amis ou en solo, ce réveillon peut être l'un des meilleurs.\n\nTu fais quoi demain soir ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#reveillon #celibataire #noel #amis #fetes"
+}

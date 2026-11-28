@@ -1,0 +1,59 @@
+{
+ "date": "lundi 21 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Séduction",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 QUESTIONS POUR <span class=a>LANCER UNE CONVERSATION</span> EN SOIRÉE",
+   "photo": "diner-amis/1"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "« Comment tu connais l'hôte ? »",
+   "texte": "La question parfaite pour démarrer.",
+   "photo": "amis-rire/2"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "« C'est quoi ton meilleur souvenir de l'année ? »",
+   "texte": "Ça fait parler, et sourire.",
+   "photo": "amis-rire/3"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "« Tu pars pour les fêtes ? »",
+   "texte": "De saison, et facile.",
+   "photo": "voyage-route/1"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "« Ta chanson du moment ? »",
+   "texte": "Tu découvres ses goûts.",
+   "photo": "karaoke/6"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "« Ton rêve pour 2027 ? »",
+   "texte": "Là, ça devient intéressant.",
+   "photo": "rooftop/2"
+  },
+  {
+   "type": "resume",
+   "html": "UNE BONNE QUESTION <span class=a>VAUT MIEUX</span> QU'UNE PHRASE DE DRAGUE.",
+   "photo": "fete-amis/6"
+  },
+  {
+   "type": "cta",
+   "photo": "concert-foule/4"
+  }
+ ],
+ "legende": "5 questions pour lancer une conversation en soirée. 🗨️\n\nLe plus dur, c'est le premier mot. Avec une bonne question ouverte, la conversation démarre toute seule, et tu passes pour quelqu'un d'intéressant (parce que tu t'intéresses).\n\nTa question préférée pour briser la glace ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#conversation #soiree #seduction #rencontre #confianceensoi"
+}

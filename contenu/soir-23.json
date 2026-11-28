@@ -1,0 +1,52 @@
+{
+ "date": "samedi 19 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Séduction",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "4 FAÇONS DE <span class=a>BRILLER</span> À LA SOIRÉE DE NOËL",
+   "photo": "lumieres-guirlande/4"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Une tenue qui te ressemble",
+   "texte": "Élégant(e), mais à l'aise.",
+   "photo": "femme-ville/3"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Un petit cadeau surprise",
+   "texte": "L'attention fait tout.",
+   "photo": "celebration/6"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Une histoire à raconter",
+   "texte": "Prépare ton anecdote de l'année.",
+   "photo": "amis-rire/6"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "La première danse",
+   "texte": "Lance-toi, les autres suivront.",
+   "photo": "soiree-danse/5"
+  },
+  {
+   "type": "resume",
+   "html": "CE SOIR, <span class=a>C'EST TOI LA LUMIÈRE.</span>",
+   "photo": "festival/1"
+  },
+  {
+   "type": "cta",
+   "photo": "lumieres-noel/6"
+  }
+ ],
+ "legende": "4 façons de briller à la soirée de Noël. 🌟\n\nLes soirées de fin d'année sont parfaites pour rencontrer du monde et créer des souvenirs. Un peu de préparation, beaucoup de bonne humeur, et le tour est joué.\n\nC'est quoi ta tenue de soirée de Noël ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#soireedenoel #noel #fete #seduction #style"
+}

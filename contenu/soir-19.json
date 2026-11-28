@@ -1,0 +1,52 @@
+{
+ "date": "mardi 15 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Fun",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "4 ACTIVITÉS POUR <span class=a>RENCONTRER DU MONDE</span> CET HIVER",
+   "photo": "patinoire/1"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Un cours de danse",
+   "texte": "Salsa, rock, bachata :<br>on change de partenaire.",
+   "photo": "couple-danse/3"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Un club de course",
+   "texte": "Sport le matin, café après.",
+   "photo": "homme-ville/1"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Les afterworks",
+   "texte": "Des collègues d'autres boîtes.",
+   "photo": "bar-amis/6"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Les soirées jeux",
+   "texte": "Rien de tel pour briser la glace.",
+   "photo": "amis-groupe/4"
+  },
+  {
+   "type": "resume",
+   "html": "L'HIVER N'EST PAS UNE EXCUSE <span class=a>POUR HIBERNER.</span>",
+   "photo": "patinoire/5"
+  },
+  {
+   "type": "cta",
+   "photo": "lumieres-noel/4"
+  }
+ ],
+ "legende": "4 activités pour rencontrer du monde cet hiver. ❄️\n\nQuand il fait froid, on a vite envie de rester sous la couette. Mais l'hiver est plein d'occasions de rencontres, à condition de sortir de chez soi.\n\nTu testes laquelle cette semaine ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#rencontre #hiver #celibataire #sortie #amis"
+}

@@ -1,0 +1,53 @@
+{
+ "date": "jeudi 3 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Fun",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "4 SORTIES À TESTER <span class=a>AVANT LA FIN DE L'ANNÉE</span>",
+   "photo": "concert-foule/1"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Un concert",
+   "texte": "Même d'un groupe<br>que tu ne connais pas.",
+   "photo": "musique-live/5"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "La patinoire",
+   "texte": "Tu vas tomber. Tu vas rire.",
+   "photo": "patinoire/2"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Un karaoké",
+   "texte": "Le meilleur antistress du monde.",
+   "photo": "karaoke/1"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Une soirée à thème",
+   "texte": "Déguisement obligatoire,<br>fous rires garantis.",
+   "photo": "confettis/1"
+  },
+  {
+   "type": "resume",
+   "html": "2026 N'EST PAS <span class=a>FINI.</span>",
+   "texte": "Il reste assez de soirs<br>pour de beaux souvenirs.",
+   "photo": "celebration/2"
+  },
+  {
+   "type": "cta",
+   "photo": "festival/2"
+  }
+ ],
+ "legende": "4 sorties à tester avant la fin de l'année. 🎤⛸️\n\nIl reste quelques semaines à 2026. Assez pour créer des souvenirs dont tu parleras encore l'an prochain. Choisis-en une et organise-la cette semaine.\n\nTu commences par laquelle ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#sortie #ideesortie #fun #amis #decembre"
+}

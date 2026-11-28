@@ -63,3 +63,11 @@ Un post par jour, publié automatiquement à 18 h 15 (heure de Paris). Post NN =
 - Thèmes : séduction, vie de couple, amour, ton inspirant ; parfois astrologie (signes, éléments) ou lithothérapie, présentées comme symbolique et tradition (« on dit que », « associée à »), jamais comme promesse de santé ou de résultat.
 - Photos : personnes attirantes, jamais suggestives (pas de décolleté ni de pose sensuelle), mélange d'hommes, de femmes et de couples. Source StockSnap CC0 (`| stocksnap` en 3e champ de medias/recherches.txt).
 - Mot-clé : AMOUR. Fin de post : « Envoie-le à la personne à qui tu penses » (slide) + « Écris AMOUR si tu y crois encore » (Vincent trouvait « identifie ta personne » peu attirant). Rotation citation / liste, 5 hashtags.
+
+## 4e post par jour à 20 h (décision du 28/11)
+
+- `soir-NN` part à 20 h, même NN. Contenu : `contenu/soir-NN.json`.
+- Thèmes : séduction, fêtes, sorties, célibat heureux, fun ; ton motivant pour les célibataires et les gens en quête de fun.
+- Photos sur TOUTES les slides (cta compris), en rapport avec le texte, personnes jamais suggestives.
+- Mot-clé : FUN. Fin : « Envoie-le à ta team de sortie » + « Écris FUN si tu sors ce week-end ». Rotation citation / liste.
+- Midi aussi : une image en rapport sur chaque slide des listes. Signes astro : constellations dessinées par `outils/constellations.js` (medias/candidats/constellations/<signe>.jpg).

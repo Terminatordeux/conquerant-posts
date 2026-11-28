@@ -1,0 +1,60 @@
+{
+ "date": "vendredi 25 décembre 2026, 20 h",
+ "format": "Liste",
+ "angle": "Fun",
+ "mot_cle": "FUN",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "5 RÉSOLUTIONS <span class=a>FUN</span> POUR 2027",
+   "photo": "feu-artifice/1"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Une nouvelle activité par mois",
+   "texte": "12 expériences, 12 histoires.",
+   "photo": "karaoke/2"
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Un voyage improvisé",
+   "texte": "Valise en 1 heure, départ le lendemain.",
+   "photo": "voyage-route/4"
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Plus de concerts",
+   "texte": "La musique en vrai, c'est autre chose.",
+   "photo": "musique-live/4"
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Dire oui aux invitations",
+   "texte": "Même quand tu es fatigué(e).",
+   "photo": "fete-amis/4"
+  },
+  {
+   "type": "point",
+   "n": "05",
+   "titre": "Rire tous les jours",
+   "texte": "La meilleure des résolutions.",
+   "photo": "amis-rire/4"
+  },
+  {
+   "type": "resume",
+   "html": "2027 SERA <span class=a>FUN.</span>",
+   "texte": "Ou ne sera pas.",
+   "photo": "nouvel-an/1"
+  },
+  {
+   "type": "cta",
+   "photo": "confettis/1"
+  }
+ ],
+ "legende": "5 résolutions fun pour 2027. 🎆\n\nCette année, on oublie les résolutions qu'on abandonne en février. Place à des résolutions qui donnent envie : vivre plus, rire plus, sortir plus.\n\nTa résolution fun pour 2027 ? 👇\n\n🎉 Envoie ce post à ta team de sortie.\n💬 Écris FUN si tu sors ce week-end.\n📌 Enregistre-le pour ta prochaine soirée.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#resolutions2027 #nouvelan #fun #objectifs #vivre"
+}
