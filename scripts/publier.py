@@ -75,9 +75,9 @@ def attendre(conteneur):
 def main():
     maintenant = dt.datetime.now(ZoneInfo("Europe/Paris"))
     num = int(os.environ.get("POST_NUM") or (maintenant.date() - DEBUT).days + 1)
-    # Créneaux (heure de Paris) : avant 10 h -> posts/matin-NN ; 10 h-15 h -> posts/midi-NN ; après -> posts/post-NN
+    # Créneaux (heure de Paris) : avant 10 h -> matin-NN ; 10 h-15 h -> midi-NN ; 15 h-19 h -> post-NN ; après -> soir-NN
     h = maintenant.hour
-    creneau = os.environ.get("CRENEAU") or ("matin" if h < 10 else "midi" if h < 15 else "post")
+    creneau = os.environ.get("CRENEAU") or ("matin" if h < 10 else "midi" if h < 15 else "post" if h < 19 else "soir")
     nom = os.environ.get("POST_DIR") or f"{creneau}-{num:02d}"
     dossier = os.path.join(RACINE, "posts", nom)
     marqueur = os.path.join(dossier, "publie.txt")
