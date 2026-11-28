@@ -50,3 +50,9 @@ Un post par jour, publié automatiquement à 18 h 15 (heure de Paris). Post NN =
 | 28 | Jeu 24 déc | Liste | Procrastination | GO | 5 objectifs 2027 que tu peux commencer dès cette semaine |
 | 29 | Ven 25 déc | Citation | IA | IA | « L'IA ne travaille pas à ta place. Elle te rend le temps de faire ce qui compte. » |
 | 30 | Sam 26 déc | Histoire | Se relever | DÉCLIC | Il a fini l'année au plus bas. Voici ce qu'il a changé le 1er janvier |
+
+## 2e post par jour à 7 h et stories (décision du 28/11)
+
+- Chaque jour, en plus de `post-NN` (18 h 15), un post du matin `matin-NN` part à 7 h (même NN). Contenu : `contenu/matin-NN.json`, générer avec `node outils/generer.js matin-NN`.
+- Posts du matin : courts (citation en 3 visuels ou liste de 7 à 8 visuels), rotation citation / liste / citation, mêmes règles photo, légende complète et 5 hashtags.
+- Chaque dossier contient `story.png` (1080x1920) créé par le générateur : la 1re slide en carte, « NOUVEAU POST » et « Va lire la suite sur le profil ». Il est publié en story avec le post.
