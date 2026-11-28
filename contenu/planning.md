@@ -62,4 +62,4 @@ Un post par jour, publié automatiquement à 18 h 15 (heure de Paris). Post NN =
 - `midi-NN` part vers midi (11 h 30 demandé par Vincent), même NN. Contenu : `contenu/midi-NN.json`.
 - Thèmes : séduction, vie de couple, amour, ton inspirant ; parfois astrologie (signes, éléments) ou lithothérapie, présentées comme symbolique et tradition (« on dit que », « associée à »), jamais comme promesse de santé ou de résultat.
 - Photos : personnes attirantes, jamais suggestives (pas de décolleté ni de pose sensuelle), mélange d'hommes, de femmes et de couples. Source StockSnap CC0 (`| stocksnap` en 3e champ de medias/recherches.txt).
-- Mot-clé : AMOUR (« Commente AMOUR et identifie ta personne »). Rotation citation / liste, 5 hashtags.
+- Mot-clé : AMOUR. Fin de post : « Envoie-le à la personne à qui tu penses » (slide) + « Écris AMOUR si tu y crois encore » (Vincent trouvait « identifie ta personne » peu attirant). Rotation citation / liste, 5 hashtags.
