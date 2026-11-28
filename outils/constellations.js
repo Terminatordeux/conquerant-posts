@@ -24,7 +24,7 @@ function svg(nom, c) {
   const xs = Object.values(xy).map(p => p[0]), ys = Object.values(xy).map(p => p[1]);
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
   // Zone de dessin : bas de la slide (le texte occupe le haut).
-  const W = 820, H = 560, k = Math.min(W / Math.max(x1 - x0, 1), H / Math.max(y1 - y0, 1));
+  const W = 820, H = 420, k = Math.min(W / Math.max(x1 - x0, 1), H / Math.max(y1 - y0, 1));
   const ox = 540 - (x0 + x1) / 2 * k, oy = 980 - (y0 + y1) / 2 * k;
   const P = Object.fromEntries(Object.entries(xy).map(([n, [x, y, m]]) => [n, [ox + x * k, oy + y * k, m]]));
   const r = rnd(nom.length * 7919 + nom.charCodeAt(0));

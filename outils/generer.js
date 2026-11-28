@@ -76,7 +76,9 @@ async function generer(page, num) {
     const pied = s.type === 'cta' ? '' : `<div class=h>${HANDLE}</div><div class=ar>→</div>`;
     // slide.photo = "nom-court/N" -> medias/candidats/nom-court/N.jpg en fond assombri (photos CC0 / domaine public).
     const fond = s.photo ? fs.readFileSync(path.join(RACINE, 'medias', 'candidats', s.photo + '.jpg')).toString('base64') : null;
-    const ouvre = fond ? `<body class=photo style="background-image:url(data:image/jpeg;base64,${fond})"><div class=voile></div>` : '<body>';
+    // Les constellations dessinées gardent un voile léger pour rester visibles.
+    const voile = s.photo && s.photo.startsWith('constellations/') ? '<div class=voile style="background:rgba(11,11,11,.2)"></div>' : '<div class=voile></div>';
+    const ouvre = fond ? `<body class=photo style="background-image:url(data:image/jpeg;base64,${fond})">${voile}` : '<body>';
     await page.setContent(`<html><head><style>${CSS}</style></head>${ouvre}<div class=pg>${i + 1}/${total}</div>${corps(s, c.mot_cle)}${pied}</body></html>`);
     await page.evaluate(() => document.fonts.ready);
     if (fond) await page.waitForTimeout(150);
