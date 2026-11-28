@@ -56,3 +56,10 @@ Un post par jour, publié automatiquement à 18 h 15 (heure de Paris). Post NN =
 - Chaque jour, en plus de `post-NN` (18 h 15), un post du matin `matin-NN` part à 7 h (même NN). Contenu : `contenu/matin-NN.json`, générer avec `node outils/generer.js matin-NN`.
 - Posts du matin : courts (citation en 3 visuels ou liste de 7 à 8 visuels), rotation citation / liste / citation, mêmes règles photo, légende complète et 5 hashtags.
 - Chaque dossier contient `story.png` (1080x1920) créé par le générateur : la 1re slide en carte, « NOUVEAU POST » et « Va lire la suite sur le profil ». Il est publié en story avec le post.
+
+## 3e post par jour à midi (décision du 28/11)
+
+- `midi-NN` part vers midi (11 h 30 demandé par Vincent), même NN. Contenu : `contenu/midi-NN.json`.
+- Thèmes : séduction, vie de couple, amour, ton inspirant ; parfois astrologie (signes, éléments) ou lithothérapie, présentées comme symbolique et tradition (« on dit que », « associée à »), jamais comme promesse de santé ou de résultat.
+- Photos : personnes attirantes, jamais suggestives (pas de décolleté ni de pose sensuelle), mélange d'hommes, de femmes et de couples. Source StockSnap CC0 (`| stocksnap` en 3e champ de medias/recherches.txt).
+- Mot-clé : AMOUR (« Commente AMOUR et identifie ta personne »). Rotation citation / liste, 5 hashtags.
