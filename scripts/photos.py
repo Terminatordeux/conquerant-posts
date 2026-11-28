@@ -6,7 +6,7 @@ Pour chaque nom sans dossier medias/candidats/<nom>/, télécharge jusqu'à 6 ph
 et écrit credits.json (source, auteur, licence). Aucune attribution n'est exigée pour CC0 / PDM,
 mais on garde la trace.
 """
-import json, os, sys, urllib.parse, urllib.request
+import json, os, shutil, sys, time, urllib.parse, urllib.request
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "conquerant-posts/1.0 (github actions)"}
@@ -37,10 +37,16 @@ def main():
         dossier = os.path.join(RACINE, "medias", "candidats", nom)
         if os.path.isdir(dossier):
             continue
+        time.sleep(3)  # Openverse limite le nombre de requêtes
+        try:
+            res = [r for r in chercher(q, "tall", source) if (r.get("width") or 0) >= 900]
+            if len(res) < 6:
+                time.sleep(3)
+                res += [r for r in chercher(q, None, source) if (r.get("height") or 0) >= 1000 and r not in res]
+        except Exception as e:
+            print(f"{nom} : recherche impossible ({e}), on réessaiera au prochain lancement")
+            continue
         os.makedirs(dossier)
-        res = [r for r in chercher(q, "tall", source) if (r.get("width") or 0) >= 900]
-        if len(res) < 6:
-            res += [r for r in chercher(q, None, source) if (r.get("height") or 0) >= 1000 and r not in res]
         credits, n = [], 0
         for r in res:
             if n >= 6:

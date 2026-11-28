@@ -14,6 +14,7 @@ const CTA = {
   GO: "COMMENTE <span class=a>GO</span><br>SI TU COMMENCES<br>AUJOURD'HUI.",
   IA: "COMMENTE <span class=a>IA</span><br>SI TU VEUX<br>LA SUITE.",
   'DÉCLIC': "COMMENTE <span class=a>DÉCLIC</span><br>SI TU EN AVAIS<br>BESOIN AUJOURD'HUI.",
+  AMOUR: "COMMENTE <span class=a>AMOUR</span><br>ET IDENTIFIE<br>TA PERSONNE.",
 };
 
 const CSS = `@font-face{font-family:M;src:url(data:font/woff2;base64,${POLICE}) format('woff2');font-weight:100 900}
