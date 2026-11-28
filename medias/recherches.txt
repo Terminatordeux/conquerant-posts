@@ -42,3 +42,21 @@ panier-basket | basketball hoop
 lumieres-noel | christmas lights bokeh
 feu-artifice | fireworks night
 ecriture-main | hand writing notebook
+# Posts de midi (amour, couple, séduction) : photos de personnes, source StockSnap (CC0)
+couple-plage | couple beach | stocksnap
+couple-ville | couple walking city | stocksnap
+couple-rire | couple laughing | stocksnap
+couple-cafe | couple coffee | stocksnap
+couple-soleil | couple sunset | stocksnap
+couple-mains | holding hands couple | stocksnap
+couple-danse | couple dancing | stocksnap
+couple-hiver | couple winter | stocksnap
+femme-sourire | woman smiling portrait | stocksnap
+femme-elegante | woman fashion | stocksnap
+femme-nature | woman nature | stocksnap
+homme-portrait | man portrait | stocksnap
+homme-elegant | man suit | stocksnap
+homme-nature | man outdoors | stocksnap
+cristaux | crystals gemstones
+ciel-etoile | starry night sky
+roses-bougies | roses candles romantic

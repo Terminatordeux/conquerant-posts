@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Télécharge des photos candidates libres de droits (CC0 ou domaine public) depuis Openverse.
 
-Lit medias/recherches.txt : une ligne par recherche, au format « nom-court | mots-clés en anglais ».
+Lit medias/recherches.txt : une ligne par recherche, au format « nom-court | mots-clés en anglais [| sources Openverse, ex. stocksnap] ».
 Pour chaque nom sans dossier medias/candidats/<nom>/, télécharge jusqu'à 6 photos (verticales de préférence)
 et écrit credits.json (source, auteur, licence). Aucune attribution n'est exigée pour CC0 / PDM,
 mais on garde la trace.
@@ -17,10 +17,12 @@ def get(url):
         return r.read()
 
 
-def chercher(q, ratio):
+def chercher(q, ratio, source=None):
     p = {"q": q, "license": "cc0,pdm", "page_size": "20", "mature": "false", "extension": "jpg"}
     if ratio:
         p["aspect_ratio"] = ratio
+    if source:
+        p["source"] = source
     return json.loads(get("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(p)))["results"]
 
 
@@ -29,14 +31,16 @@ def main():
     for l in lignes:
         if "|" not in l or l.strip().startswith("#"):
             continue
-        nom, q = [x.strip() for x in l.split("|", 1)]
+        champs = [x.strip() for x in l.split("|")]
+        nom, q = champs[0], champs[1]
+        source = champs[2] if len(champs) > 2 else None
         dossier = os.path.join(RACINE, "medias", "candidats", nom)
         if os.path.isdir(dossier):
             continue
         os.makedirs(dossier)
-        res = [r for r in chercher(q, "tall") if (r.get("width") or 0) >= 900]
+        res = [r for r in chercher(q, "tall", source) if (r.get("width") or 0) >= 900]
         if len(res) < 6:
-            res += [r for r in chercher(q, None) if (r.get("height") or 0) >= 1000 and r not in res]
+            res += [r for r in chercher(q, None, source) if (r.get("height") or 0) >= 1000 and r not in res]
         credits, n = [], 0
         for r in res:
             if n >= 6:
