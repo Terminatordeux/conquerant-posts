@@ -7,9 +7,9 @@ on:
     - cron: "58 5 * * *"    # ~7 h Paris (hiver) : posts/matin-NN
     - cron: "17 6 * * *"
     - cron: "41 6 * * *"
-    - cron: "58 10 * * *"   # ~12 h Paris (hiver) : posts/midi-NN
-    - cron: "17 11 * * *"
-    - cron: "41 11 * * *"
+    - cron: "28 10 * * *"   # ~11 h 30 Paris (hiver) : posts/midi-NN
+    - cron: "47 10 * * *"
+    - cron: "11 11 * * *"
     - cron: "13 17 * * *"   # ~18 h 15 Paris (hiver) : posts/post-NN
     - cron: "33 17 * * *"
     - cron: "52 17 * * *"
