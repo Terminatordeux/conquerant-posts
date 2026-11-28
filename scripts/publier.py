@@ -73,9 +73,11 @@ def attendre(conteneur):
 
 
 def main():
-    aujourd_hui = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
-    num = int(os.environ.get("POST_NUM") or (aujourd_hui - DEBUT).days + 1)
-    nom = os.environ.get("POST_DIR") or f"post-{num:02d}"
+    maintenant = dt.datetime.now(ZoneInfo("Europe/Paris"))
+    num = int(os.environ.get("POST_NUM") or (maintenant.date() - DEBUT).days + 1)
+    # Créneau du matin (avant midi, Paris) -> posts/matin-NN ; créneau du soir -> posts/post-NN
+    creneau = os.environ.get("CRENEAU") or ("matin" if maintenant.hour < 12 else "post")
+    nom = os.environ.get("POST_DIR") or f"{creneau}-{num:02d}"
     dossier = os.path.join(RACINE, "posts", nom)
     marqueur = os.path.join(dossier, "publie.txt")
     if not os.path.isdir(dossier):
@@ -114,6 +116,25 @@ def main():
     with open(marqueur, "w", encoding="utf-8") as f:
         f.write(f"{dt.datetime.now(ZoneInfo('Europe/Paris')).isoformat()} {pub['id']} {lien}\n")
     print(f"Publié sur @{moi.get('username')} : {lien}")
+    publier_story(uid, dossier, base, marqueur)
+
+
+def publier_story(uid, dossier, base, marqueur):
+    """Publie story.jpg (1080x1920) en story. Un échec ici ne remet pas en cause le post déjà publié."""
+    if os.environ.get("STORY", "1") == "0":
+        return
+    if not os.path.exists(os.path.join(dossier, "story.jpg")):
+        print("::warning::Pas de story.jpg, story non publiée.")
+        return
+    try:
+        c = appel("POST", f"{uid}/media", media_type="STORIES", image_url=base + "story.jpg")
+        attendre(c["id"])
+        st = appel("POST", f"{uid}/media_publish", creation_id=c["id"])
+        with open(marqueur, "a", encoding="utf-8") as f:
+            f.write(f"story {st['id']}\n")
+        print(f"Story publiée : {st['id']}")
+    except SystemExit as e:
+        print(f"::warning::Story non publiée : {e}")
 
 
 if __name__ == "__main__":

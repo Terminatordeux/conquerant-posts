@@ -1,8 +1,9 @@
-name: Publier le post du jour
+name: Publier le post du créneau (7 h et 18 h 15)
 
 on:
   schedule:
-    - cron: "15 17 * * *"   # 18 h 15 à Paris en hiver (GitHub peut décaler de quelques minutes)
+    - cron: "0 6 * * *"     # 7 h à Paris en hiver : publie posts/matin-NN
+    - cron: "15 17 * * *"   # 18 h 15 à Paris en hiver : publie posts/post-NN (GitHub peut décaler de quelques minutes)
   workflow_dispatch:
     inputs:
       post_num:
@@ -11,6 +12,13 @@ on:
       post_dir:
         description: "Dossier à publier dans posts/ (ex. ce-soir-1), prioritaire sur le numéro"
         required: false
+      creneau:
+        description: "matin ou post (vide = selon l'heure de Paris)"
+        required: false
+      story:
+        description: "1 = publier aussi la story, 0 = non"
+        required: false
+        default: "1"
       dry_run:
         description: "1 = vérifier sans publier"
         required: false
@@ -43,6 +51,8 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           POST_NUM: ${{ inputs.post_num }}
           POST_DIR: ${{ inputs.post_dir }}
+          CRENEAU: ${{ inputs.creneau }}
+          STORY: ${{ inputs.story || '1' }}
           DRY_RUN: ${{ inputs.dry_run }}
           BRANCHE: ${{ env.REF_IMAGES }}
         run: |
@@ -51,5 +61,6 @@ jobs:
       - name: Marquer comme publié
         if: success()
         run: |
+          git pull --rebase -q || true
           git add posts/*/publie.txt 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Post publié" && git push)
