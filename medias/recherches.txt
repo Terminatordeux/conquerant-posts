@@ -60,3 +60,40 @@ homme-nature | man outdoors | stocksnap
 cristaux | crystals gemstones
 ciel-etoile | starry night sky
 roses-bougies | roses candles romantic
+# Posts de midi : une image par slide (demande de Vincent du 28/11)
+const-belier | aries constellation
+const-lion | leo constellation
+const-sagittaire | sagittarius constellation
+const-cancer | cancer constellation
+const-scorpion | scorpius constellation
+const-poissons | pisces constellation
+const-taureau | taurus constellation
+const-vierge | virgo constellation
+const-capricorne | capricornus constellation
+const-gemeaux | gemini constellation
+const-balance | libra constellation
+const-verseau | aquarius constellation
+zodiaque | zodiac signs
+element-feu | fire flames
+element-terre | soil earth field
+element-air | wind clouds sky
+element-eau | ocean waves water
+pierre-quartz-rose | rose quartz
+pierre-rhodonite | rhodonite
+pierre-lune | moonstone
+pierre-grenat | garnet gemstone
+marche-noel | christmas market
+cuisine-deux | couple cooking | stocksnap
+ville-nuit | city lights night street
+jeu-societe | board game candles
+lettre-amour | love letter writing
+cafe-tasses | two coffee cups
+telephone-message | phone message hands | stocksnap
+gateau-part | slice of cake
+dispute-couple | couple talking serious | stocksnap
+couple-canape | couple couch | stocksnap
+couple-rire2 | happy couple laughing outdoor | stocksnap
+amis-groupe | friends group | stocksnap
+couple-voyage | couple travel | stocksnap
+calin | couple hug | stocksnap
+bague | engagement ring
