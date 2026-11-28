@@ -1,0 +1,41 @@
+{
+ "date": "dimanche 13 décembre 2026, 12 h",
+ "format": "Liste",
+ "angle": "Astrologie",
+ "mot_cle": "AMOUR",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "LES 3 SIGNES D'<span class=a>EAU</span> EN AMOUR",
+   "photo": "ciel-etoile/2"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Cancer",
+   "texte": "On le dit protecteur et tendre.<br>Il aime en prenant soin."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Scorpion",
+   "texte": "On le dit intense et fidèle.<br>Il aime tout ou rien."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Poissons",
+   "texte": "On le dit rêveur et sensible.<br>Il aime avec le cœur ouvert."
+  },
+  {
+   "type": "resume",
+   "html": "BEAUCOUP DE <span class=a>PROFONDEUR.</span>",
+   "texte": "Avec eux, on se sent compris."
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Les 3 signes d'eau en amour selon l'astrologie 🌊\n\nCancer, Scorpion, Poissons : on les dit sensibles, intuitifs et profondément loyaux. Quand ils aiment, ce n'est jamais à moitié.\n\nTu es d'eau ou tu partages ta vie avec un signe d'eau ? 👇\n\nÉcris AMOUR en commentaire et identifie la personne à qui tu penses.\n\n📌 Enregistre ce post pour le relire.\n📤 Envoie-le à ton Cancer, ton Scorpion ou ton Poissons.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#astrologie #cancer #scorpion #poissons #amour"
+}

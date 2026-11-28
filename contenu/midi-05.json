@@ -1,0 +1,47 @@
+{
+ "date": "mardi 1 décembre 2026, 12 h",
+ "format": "Liste",
+ "angle": "Astrologie",
+ "mot_cle": "AMOUR",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "CE QUE CHAQUE <span class=a>ÉLÉMENT</span> CHERCHE EN AMOUR",
+   "photo": "ciel-etoile/1"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Feu",
+   "texte": "Bélier, Lion, Sagittaire.<br>On dit qu'ils veulent de la passion."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Terre",
+   "texte": "Taureau, Vierge, Capricorne.<br>On dit qu'ils veulent de la stabilité."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Air",
+   "texte": "Gémeaux, Balance, Verseau.<br>On dit qu'ils veulent de la complicité."
+  },
+  {
+   "type": "point",
+   "n": "04",
+   "titre": "Eau",
+   "texte": "Cancer, Scorpion, Poissons.<br>On dit qu'ils veulent de la profondeur."
+  },
+  {
+   "type": "resume",
+   "html": "ET TOI, TU TE <span class=a>RECONNAIS ?</span>",
+   "texte": "Ton signe ne décide pas pour toi.<br>Mais il peut te faire réfléchir."
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Ce que chaque élément cherche en amour, selon l'astrologie. 🔥🌍💨🌊\n\nFeu, Terre, Air, Eau : en astrologie, chaque signe appartient à un élément, et chacun aurait sa façon d'aimer. Vrai ou pas, c'est un bon prétexte pour se demander ce qu'on attend vraiment d'une relation.\n\nDis-nous ton signe et celui de ta personne 👇\n\nÉcris AMOUR en commentaire et identifie la personne à qui tu penses.\n\n📌 Enregistre ce post pour le relire.\n📤 Envoie-le à ta personne, pour comparer vos signes.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#astrologie #signeastrologique #zodiaque #amour #couple"
+}

@@ -1,0 +1,41 @@
+{
+ "date": "jeudi 17 décembre 2026, 12 h",
+ "format": "Liste",
+ "angle": "Astrologie",
+ "mot_cle": "AMOUR",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "LES 3 SIGNES DE <span class=a>TERRE</span> EN AMOUR",
+   "photo": "cristaux/3"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Taureau",
+   "texte": "On le dit fidèle et sensuel.<br>Il aime le confort à deux."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Vierge",
+   "texte": "On le dit attentionné et précis.<br>Il aime par les actes."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Capricorne",
+   "texte": "On le dit sérieux et loyal.<br>Il construit pour durer."
+  },
+  {
+   "type": "resume",
+   "html": "BEAUCOUP DE <span class=a>STABILITÉ.</span>",
+   "texte": "Avec eux, on sait où on va."
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Les 3 signes de terre en amour selon l'astrologie 🌍\n\nTaureau, Vierge, Capricorne : on les dit fiables, patients et concrets. Ils ne promettent pas la lune, ils construisent la maison.\n\nTu es de terre ou tu en aimes un ? 👇\n\nÉcris AMOUR en commentaire et identifie la personne à qui tu penses.\n\n📌 Enregistre ce post pour le relire.\n📤 Envoie-le à ton Taureau, ta Vierge ou ton Capricorne.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#astrologie #taureau #vierge #capricorne #amour"
+}

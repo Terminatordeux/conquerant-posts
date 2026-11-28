@@ -1,0 +1,41 @@
+{
+ "date": "samedi 19 décembre 2026, 12 h",
+ "format": "Liste",
+ "angle": "Astrologie",
+ "mot_cle": "AMOUR",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "LES 3 SIGNES D'<span class=a>AIR</span> EN AMOUR",
+   "photo": "ciel-etoile/3"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Gémeaux",
+   "texte": "On le dit drôle et curieux.<br>Il aime par la conversation."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Balance",
+   "texte": "On le dit charmant et juste.<br>Il cherche l'harmonie."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Verseau",
+   "texte": "On le dit libre et original.<br>Il aime en ami d'abord."
+  },
+  {
+   "type": "resume",
+   "html": "BEAUCOUP DE <span class=a>COMPLICITÉ.</span>",
+   "texte": "Avec eux, on ne s'ennuie jamais."
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Les 3 signes d'air en amour selon l'astrologie 💨\n\nGémeaux, Balance, Verseau : on les dit sociables, drôles et curieux. Pour les séduire, il faut d'abord les faire parler (et rire).\n\nTu es d'air ou tu en aimes un ? 👇\n\nÉcris AMOUR en commentaire et identifie la personne à qui tu penses.\n\n📌 Enregistre ce post pour le relire.\n📤 Envoie-le à ton Gémeaux, ta Balance ou ton Verseau.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#astrologie #gemeaux #balance #verseau #amour"
+}

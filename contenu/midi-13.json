@@ -1,0 +1,41 @@
+{
+ "date": "mercredi 9 décembre 2026, 12 h",
+ "format": "Liste",
+ "angle": "Astrologie",
+ "mot_cle": "AMOUR",
+ "slides": [
+  {
+   "type": "accroche",
+   "html": "LES 3 SIGNES DE <span class=a>FEU</span> EN AMOUR",
+   "photo": "ciel-etoile/4"
+  },
+  {
+   "type": "point",
+   "n": "01",
+   "titre": "Bélier",
+   "texte": "On le dit direct et passionné.<br>Il fonce quand il aime."
+  },
+  {
+   "type": "point",
+   "n": "02",
+   "titre": "Lion",
+   "texte": "On le dit généreux et fier.<br>Il aime être admiré, et admirer."
+  },
+  {
+   "type": "point",
+   "n": "03",
+   "titre": "Sagittaire",
+   "texte": "On le dit libre et joyeux.<br>Il veut un partenaire d'aventure."
+  },
+  {
+   "type": "resume",
+   "html": "BEAUCOUP DE <span class=a>FLAMME.</span>",
+   "texte": "Avec eux, l'amour ne s'ennuie pas."
+  },
+  {
+   "type": "cta"
+  }
+ ],
+ "legende": "Les 3 signes de feu en amour selon l'astrologie 🔥\n\nBélier, Lion, Sagittaire : on les dit passionnés, spontanés et entiers. Un peu de vrai, un peu de jeu, et beaucoup de flamme.\n\nTu es de feu ou tu en aimes un ? 👇\n\nÉcris AMOUR en commentaire et identifie la personne à qui tu penses.\n\n📌 Enregistre ce post pour le relire.\n📤 Envoie-le à ton Bélier, ton Lion ou ton Sagittaire.\n➕ Abonne-toi pour ton déclic de demain : @conquerant.mindset",
+ "hashtags": "#astrologie #belier #lion #sagittaire #amour"
+}
