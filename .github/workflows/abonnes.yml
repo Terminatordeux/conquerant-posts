@@ -1,0 +1,34 @@
+name: Relever le nombre d'abonnés
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 8 */10 * *"   # tous les 10 jours environ (le 1er, 11, 21, 31), 9 h Paris
+  push:
+    paths:
+      - ".github/workflows/abonnes.yml"
+      - "resultats/releve.txt"
+
+permissions:
+  contents: write
+
+concurrency: abonnes
+
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lire les abonnés via l'API
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python scripts/abonnes.py
+      - name: Enregistrer
+        run: |
+          git config user.name "releve-abonnes"
+          git config user.email "actions@users.noreply.github.com"
+          git add resultats
+          git diff --cached --quiet || (git commit -m "Relevé des abonnés" && git pull --rebase && git push)
