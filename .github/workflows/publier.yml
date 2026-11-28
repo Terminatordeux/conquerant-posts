@@ -1,4 +1,4 @@
-name: Publier le post du créneau (7 h et 18 h 15)
+name: Publier le post du créneau (7 h, 12 h, 18 h 15)
 
 on:
   schedule:
@@ -7,6 +7,9 @@ on:
     - cron: "58 5 * * *"    # ~7 h Paris (hiver) : posts/matin-NN
     - cron: "17 6 * * *"
     - cron: "41 6 * * *"
+    - cron: "58 10 * * *"   # ~12 h Paris (hiver) : posts/midi-NN
+    - cron: "17 11 * * *"
+    - cron: "41 11 * * *"
     - cron: "13 17 * * *"   # ~18 h 15 Paris (hiver) : posts/post-NN
     - cron: "33 17 * * *"
     - cron: "52 17 * * *"
@@ -19,7 +22,7 @@ on:
         description: "Dossier à publier dans posts/ (ex. ce-soir-1), prioritaire sur le numéro"
         required: false
       creneau:
-        description: "matin ou post (vide = selon l'heure de Paris)"
+        description: "matin, midi ou post (vide = selon l'heure de Paris)"
         required: false
       story:
         description: "1 = publier aussi la story, 0 = non"
