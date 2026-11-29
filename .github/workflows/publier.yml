@@ -45,7 +45,11 @@ jobs:
   publier:
     runs-on: ubuntu-latest
     steps:
+      # Toujours la dernière version de main au démarrage du job (et non le commit du déclenchement),
+      # pour voir le publie.txt d'un run précédent mis en file d'attente : pas de doublon.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
