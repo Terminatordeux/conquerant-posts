@@ -75,9 +75,18 @@ def attendre(conteneur):
 def main():
     maintenant = dt.datetime.now(ZoneInfo("Europe/Paris"))
     num = int(os.environ.get("POST_NUM") or (maintenant.date() - DEBUT).days + 1)
-    # Créneaux (heure de Paris) : avant 10 h -> matin-NN ; 10 h-15 h -> midi-NN ; 15 h-19 h -> post-NN ; après -> soir-NN
-    h = maintenant.hour
-    creneau = os.environ.get("CRENEAU") or ("matin" if h < 10 else "midi" if h < 15 else "post" if h < 19 else "soir")
+    # Créneaux (heure de Paris) : matin-NN 6 h 50-9 h 30, midi-NN 11 h 20-14 h, post-NN 18 h 05-19 h 45, soir-NN 19 h 50-22 h 30
+    creneau = os.environ.get("CRENEAU")
+    if not creneau and not os.environ.get("POST_DIR"):
+        # Déclenchement automatique : on ne publie que dans la fenêtre du créneau.
+        # GitHub retarde parfois les crons de plusieurs heures ; hors fenêtre, on ne fait rien.
+        minutes = maintenant.hour * 60 + maintenant.minute
+        fenetres = [("matin", 6 * 60 + 50, 9 * 60 + 30), ("midi", 11 * 60 + 20, 14 * 60),
+                    ("post", 18 * 60 + 5, 19 * 60 + 45), ("soir", 19 * 60 + 50, 22 * 60 + 30)]
+        creneau = next((c for c, debut, fin in fenetres if debut <= minutes <= fin), None)
+        if not creneau:
+            print(f"{maintenant:%H:%M} (Paris) : hors de tout créneau de publication, rien à faire.")
+            return
     nom = os.environ.get("POST_DIR") or f"{creneau}-{num:02d}"
     dossier = os.path.join(RACINE, "posts", nom)
     marqueur = os.path.join(dossier, "publie.txt")
