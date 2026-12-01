@@ -2,20 +2,13 @@ name: Publier le post du créneau (7 h, 11 h 30, 18 h 15, 20 h)
 
 on:
   schedule:
-    # GitHub peut retarder ou sauter un déclenchement planifié : chaque créneau a 3 essais,
-    # le script ne republie jamais un dossier qui a déjà son publie.txt.
-    - cron: "58 5 * * *"    # ~7 h Paris (hiver) : posts/matin-NN
-    - cron: "17 6 * * *"
-    - cron: "41 6 * * *"
-    - cron: "28 10 * * *"   # ~11 h 30 Paris (hiver) : posts/midi-NN
-    - cron: "47 10 * * *"
-    - cron: "11 11 * * *"
-    - cron: "13 17 * * *"   # ~18 h 15 Paris (hiver) : posts/post-NN
-    - cron: "33 17 * * *"
-    - cron: "52 17 * * *"
-    - cron: "58 18 * * *"   # ~20 h Paris (hiver) : posts/soir-NN
-    - cron: "17 19 * * *"
-    - cron: "41 19 * * *"
+    # GitHub retarde ou saute souvent les crons : on tente toutes les 10 min pendant chaque créneau.
+    # Hors fenêtre, publier.py ne fait rien ; un dossier déjà publié (publie.txt) n'est jamais republié.
+    - cron: "*/10 6,7 * * *"         # matin-NN : 7 h-8 h 50 Paris (hiver)
+    - cron: "20-50/10 10 * * *"      # midi-NN : 11 h 20-11 h 50
+    - cron: "*/10 11,12 * * *"       #           12 h-13 h 50
+    - cron: "5-55/10 17 * * *"       # post-NN : 18 h 05-18 h 55
+    - cron: "*/10 19,20 * * *"       # soir-NN : 20 h-21 h 50
   workflow_dispatch:
     inputs:
       post_num:
