@@ -1,0 +1,548 @@
+{
+ "compte": {
+  "id": "17841477622054718",
+  "followers_count": 242,
+  "follows_count": 220,
+  "media_count": 22,
+  "username": "conquerant.mindset"
+ },
+ "compte_insights": {
+  "reach": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYltTLLrxviJLXDF8Cm5Ek3\"}}"
+  },
+  "views": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGuvyKKYWrxdZjbq2tVKnO-\"}}"
+  },
+  "accounts_engaged": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASgR3nK5m7b-9511GX7qqAw\"}}"
+  },
+  "total_interactions": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ah50LEHe1hGU4EQc6MwNAi2\"}}"
+  },
+  "profile_views": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AawZqmPIvZUdAQ-6Ho7qam6\"}}"
+  },
+  "follows_and_unfollows": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APANyYnG3q2T2Y4tGabslud\"}}"
+  },
+  "likes": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Avh79Kl7IobPVeJeZh6sJSs\"}}"
+  },
+  "comments": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_tHBUCykIKIq_hLr4Qt0C2\"}}"
+  },
+  "shares": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AN6tWgp5ka72P_-ANqqiSQO\"}}"
+  },
+  "saves": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_K6BNpM4euK9ZhXQkk3AJl\"}}"
+  },
+  "website_clicks": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMM1YfsdTcXjm3J5-djUHm8\"}}"
+  },
+  "profile_links_taps": {
+   "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Awj6jWKqo2jku3Jw97FBvV4\"}}"
+  }
+ },
+ "follower_count_jour": {
+  "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnfPP3wUCG4rqIASxTewRfb\"}}"
+ },
+ "reach_jour": {
+  "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxGgQPtTmSDGQM1RrPOVQBh\"}}"
+ },
+ "reach_par_follow_type": {
+  "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6QzS6JgG1vo0Or9bU-pGmE\"}}"
+ },
+ "reach_par_media_product_type": {
+  "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Abhmv7zA-gG0Bmopa-TYhnp\"}}"
+ },
+ "demographie": {
+  "erreur": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADB9gqwuFGRZ4eT7Yp30Rb1\"}}"
+ },
+ "medias": [
+  {
+   "id": "18156794272527770",
+   "caption": "La confiance en soi est le plus beau des charmes.\n\nOn pense que séduire, c'est avoir le bo",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgcWA_KmgLt/",
+   "timestamp": "2026-12-02T10:30:30+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18049881743821766",
+   "caption": "Un mental fort se construit dès le réveil.\n\nCes 5 habitudes prennent moins de 15 minutes. ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dgb3J7eGq3k/",
+   "timestamp": "2026-12-02T06:00:55+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18103924997412581",
+   "caption": "Tomber n'est pas un échec. Rester au sol, si.\n\nTout le monde tombe : un projet raté, une r",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgafxGXjpje/",
+   "timestamp": "2026-12-01T17:17:12+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18460797133192563",
+   "caption": "Fais-le maintenant. Plus tard devient souvent jamais.\n\nCette tâche que tu repousses depuis",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgZeMJADKOb/",
+   "timestamp": "2026-12-01T07:44:11+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18113622836138392",
+   "caption": "Les meilleures histoires commencent par « allez, on y va ! » ✨\n\nCombien de belles soirées ",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgYGxnlmr_r/",
+   "timestamp": "2026-11-30T19:00:26+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18132554854865973",
+   "caption": "Une heure de gagnée par jour, c'est 365 heures par an. Pour ton projet, ton sport, ta fami",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgX7BlJDPVm/",
+   "timestamp": "2026-11-30T17:17:40+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "17973090359964387",
+   "caption": "Aime-toi d'abord. Le reste suivra.\n\nTant que tu cherches chez l'autre la valeur que tu ne ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgXMeDUDSCc/",
+   "timestamp": "2026-11-30T10:30:58+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18095592497202516",
+   "caption": "Nouveau lundi. Nouvelle chance.\n\nPeu importe comment s'est passée ta semaine dernière. Ce ",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgWtcCLjtRS/",
+   "timestamp": "2026-11-30T05:59:49+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18027211178922615",
+   "caption": "4 raisons d'adorer être célibataire. 😎\n\nÊtre célibataire, ce n'est pas attendre quelqu'un.",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgVhcItGPNk/",
+   "timestamp": "2026-11-29T18:55:37+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "17887617906525579",
+   "caption": "Le premier Harry Potter a été refusé par 12 éditeurs avant d'être publié.\n\nJ.K. Rowling au",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgVWMP9mw8u/",
+   "timestamp": "2026-11-29T17:17:20+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "17965347981258742",
+   "caption": "5 signes que ta relation est saine. Combien tu en coches ?\n\nUne relation saine, ce n'est p",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgUtEkulZwo/",
+   "timestamp": "2026-11-29T11:18:02+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18140939341645854",
+   "caption": "Tu peux apprendre presque n'importe quoi avec une IA. Voici comment.\n\nUne langue, le code,",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgTgaTRGJh_/",
+   "timestamp": "2026-11-29T00:08:15+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18107366672561261",
+   "caption": "Samedi soir. Sors, ris, vis. Le reste attendra lundi. 🎉\n\nTu as bossé toute la semaine. Ce ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgS4inPmZ3l/",
+   "timestamp": "2026-11-28T18:19:47+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18147097906611647",
+   "caption": "L'IA ne te remplacera pas. Quelqu'un qui l'utilise, peut-être.\n\nPas besoin d'être expert. ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgSykn0EovI/",
+   "timestamp": "2026-11-28T17:27:41+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18375430228244059",
+   "caption": "L'amour ne se trouve pas. Il se construit.\n\nOn attend souvent le coup de foudre parfait. M",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgSFw-7jSfb/",
+   "timestamp": "2026-11-28T10:56:04+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "17916819765553626",
+   "caption": "Le matin décide de ta journée. Gagne-le.\n\nPas besoin de te lever à 5 h. Fais juste une cho",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgRotUZJUsR/",
+   "timestamp": "2026-11-28T06:42:12+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18648851152002914",
+   "caption": "Personne ne viendra te sauver. Bonne nouvelle : tu n'as besoin de personne.\n\nÇa peut faire",
+   "comments_count": 0,
+   "like_count": 6,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgQtdTBDTfW/",
+   "timestamp": "2026-11-27T22:04:31+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "17998022490061717",
+   "caption": "5 minutes par jour. C'est tout ce qu'il s'est imposé.\n\nOn repousse souvent parce que l'obj",
+   "comments_count": 1,
+   "like_count": 7,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgQtCxPjRRL/",
+   "timestamp": "2026-11-27T22:00:55+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "17936008716423003",
+   "caption": "Bloqué sur un projet ? Le problème n'est pas toujours la motivation. C'est souvent le flou",
+   "comments_count": 0,
+   "like_count": 5,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgQskl2kWsd/",
+   "timestamp": "2026-11-27T21:56:41+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18171535528478566",
+   "caption": "Tu n'es pas en retard. Tu es en chemin.\n\nLes réseaux te montrent la ligne d'arrivée des au",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgQsKCfm_w1/",
+   "timestamp": "2026-11-27T21:53:10+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18099902420139775",
+   "caption": "Un mental d'acier ne tombe pas du ciel. Il se forge, une habitude à la fois.\n\nPas besoin d",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgQrvW1o3nU/",
+   "timestamp": "2026-11-27T21:49:32+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  },
+  {
+   "id": "18341299801272332",
+   "caption": "Tu n'es pas paresseux. Tu as juste peur de commencer.\n\nLa procrastination ne ressemble pas",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgQqepOjCHg/",
+   "timestamp": "2026-11-27T21:38:30+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "likes": null,
+    "comments": null,
+    "total_interactions": null,
+    "follows": null,
+    "profile_visits": null,
+    "profile_activity": null
+   }
+  }
+ ]
+}
