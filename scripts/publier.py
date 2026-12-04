@@ -93,6 +93,12 @@ def main():
     if not os.path.isdir(dossier):
         sys.exit(f"Pas de dossier {dossier} : rien à publier aujourd'hui.")
     if os.path.exists(marqueur):
+        # STORY=seule : republier uniquement la story d'un post déjà en ligne dont la story a échoué.
+        if os.environ.get("STORY") == "seule" and "story " not in open(marqueur, encoding="utf-8").read():
+            base = (f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/"
+                    f"{os.environ.get('BRANCHE', 'main')}/posts/{nom}/")
+            publier_story(IG_USER_ID, dossier, base, marqueur)
+            return
         print(f"{nom} déjà publié, je ne fais rien.")
         return
 
@@ -136,15 +142,20 @@ def publier_story(uid, dossier, base, marqueur):
     if not os.path.exists(os.path.join(dossier, "story.jpg")):
         print("::warning::Pas de story.jpg, story non publiée.")
         return
-    try:
-        c = appel("POST", f"{uid}/media", media_type="STORIES", image_url=base + "story.jpg")
-        attendre(c["id"])
-        st = appel("POST", f"{uid}/media_publish", creation_id=c["id"])
-        with open(marqueur, "a", encoding="utf-8") as f:
-            f.write(f"story {st['id']}\n")
-        print(f"Story publiée : {st['id']}")
-    except SystemExit as e:
-        print(f"::warning::Story non publiée : {e}")
+    # Meta répond parfois « contenu introuvable » juste après un conteneur prêt : jusqu'à 3 essais.
+    for essai in range(1, 4):
+        try:
+            c = appel("POST", f"{uid}/media", media_type="STORIES", image_url=base + "story.jpg")
+            attendre(c["id"])
+            time.sleep(5)
+            st = appel("POST", f"{uid}/media_publish", creation_id=c["id"])
+            with open(marqueur, "a", encoding="utf-8") as f:
+                f.write(f"story {st['id']}\n")
+            print(f"Story publiée : {st['id']}")
+            return
+        except SystemExit as e:
+            print(f"::warning::Story non publiée (essai {essai}/3) : {e}")
+            time.sleep(20)
 
 
 if __name__ == "__main__":

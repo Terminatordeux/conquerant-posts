@@ -21,7 +21,7 @@ on:
         description: "matin, midi, post ou soir (vide = selon l'heure de Paris)"
         required: false
       story:
-        description: "1 = publier aussi la story, 0 = non"
+        description: "1 = publier aussi la story, 0 = non, seule = story seule d un post déjà publié"
         required: false
         default: "1"
       dry_run:
